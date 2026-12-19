@@ -6,9 +6,11 @@
 
 GitHub is a website where people share projects. If this is your first visit, skip the file list above and scroll down to read the whole guide. No account or download needed.
 
-**Jump ahead:** [Six careers](#choose-a-role) · [Free courses](#free-courses) · [Cnid's story](#how-cnid-got-started) · [Compute](#tokens-and-compute) · [Grants](#ai-research-grants-and-support) · [Deadlines](#deadlines-to-watch) · [Community field notes](#share-what-you-learned)
+**Start here:** [Try the experiment](#your-first-experiment) · [See the research](#what-does-a-passing-test-prove) · [Build a tool](#research-engineer)
 
-As you try something, jot down **what you tried, what happened and what you'd tell the next person**. Come back with those three sentences and you can help write the next version of this guide.
+**Find support:** [Six careers](#choose-a-role) · [Free courses](#free-courses) · [Compute](#tokens-and-compute) · [Grants](#ai-research-grants-and-support) · [Deadlines](#deadlines-to-watch)
+
+**Coming back?** [Share a field note](#share-what-you-learned) about what you tried, what happened and what you'd tell the next person.
 
 ## Your first experiment
 
@@ -33,7 +35,35 @@ Here are six invented reports. A person checked every link first, so you have an
 
 The scores answer different questions. “How many AI assessments matched the answer key?” counts whole reports. “How many broken links did the AI catch?” counts individual links. Choosing what to measure is part of doing research.
 
-**Your first field note could start here.** Did you count report E as wrong because the links were in a different order? What would you tell someone doing this for the first time? [Share a tip or see what others tried](#share-what-you-learned).
+Look again at report E. If you compared the lists from left to right, you might have marked a correct answer wrong. Now imagine using that score to decide which AI system to trust.
+
+## What does a passing test prove?
+
+**The field guide, the lab and the tools meet at questions like this one.** You can explore it from any of three starting points.
+
+### Try it in the field guide
+
+Score the [six reports](#your-first-experiment) a second time, but now require the links to appear in the same order. The score drops from **4 of 6 to 3 of 6**, even though the assistant found exactly the same links. What would the editor have to ask for to make order matter?
+
+### Look at a real study
+
+In [a recorded Yassa comparison](https://github.com/cnidrs/yassa/blob/374ca3a796e1b136d314ae343ed3ad3500c88700/README.md#live-evidence), two AI agents each rebuilt the same software once. One used an extra set of instructions called Dovetail. It passed **66 of 87 tests**. The other passed **64**.
+
+Both programs rejected the same invalid input. Two tests expected the error message to include the word “square”. One program described the same requirement in different words. That explained the entire gap. This comparison didn't show that either program was better at the math.
+
+**Open question:** Would the difference persist if the tests accepted different wording but still caught incorrect behavior? A new test would be a follow-up study, not a reason to change the original scores.
+
+### Build a tool someone else can check
+
+Try the [research engineer exercise](#research-engineer). Give your checker two examples: a correct list in a different order, and a list with a missing link. It should accept the first and catch the second. If you prefer working on paper, write the cases and trade them with someone who codes.
+
+[Yassa](https://github.com/cnidrs/yassa) is a tool for running comparisons like these. [Trellis](https://github.com/cnidrs/trellis) tackles a different part of the work: tracing a conclusion back to its sources. [Tracer](https://github.com/cnidrs/tracer) shows what happens when an experiment can't answer its question. [Read how Cnid got started](#how-cnid-got-started).
+
+### Bring a result back
+
+What if a checker accepts a list with the same link repeated twice? [Leave a field note](#share-what-you-learned) with the input, the result you expected and what actually happened. Another reader can try it, a builder can turn it into a test, and a researcher can investigate when that mistake matters.
+
+**The idea for `cnid.rs`:** give each research question a home where you can try an exercise, inspect the evidence, find the tool and see what other people discovered. For now, you can follow that path here on GitHub.
 
 ## Choose a role
 
@@ -111,7 +141,7 @@ In 2023 he started exploring AI independently with Python tools, prompts and con
 
 **Can I trace an answer back to its source?** Cnid co-developed [Trellis](https://github.com/cnidrs/trellis). It lets a model inspect parts of a large document collection and links conclusions to the passages behind them.
 
-**What does a higher score mean?** Cnid created [Yassa](https://github.com/cnidrs/yassa) to compare how AI agents perform with different instructions and skills. In one coding study, an agent using a skill passed 66 of 87 tests, compared with 64 without it. The two extra passes came from error-message wording. They didn't show that the math was more accurate.
+**What does a higher score mean?** Cnid created [Yassa](https://github.com/cnidrs/yassa) to compare how AI agents perform with different instructions and skills. The [two-test difference](#look-at-a-real-study) is an example of why he looks at individual failures before interpreting the total.
 
 **Did the event I wanted to study actually happen?** [Tracer](https://github.com/cnidrs/tracer/blob/main/research/23-managed-observation-results.md) asked whether an agent could recover exact records after its working history was shortened. The team ran three sessions with extra history and three comparison sessions. None of the longer sessions showed the signal the team had chosen to start the recovery test.
 

@@ -5,6 +5,7 @@ Use this file to route a human's question, not as a script to recite. The [READM
 ## Route by intent
 
 - **New to GitHub, no code or budget:** [Paper exercise](README.md#your-first-experiment). Show one worked case, then let them try one. Link numbers are local to each report.
+- **How the guide, lab and tools connect:** [Follow one question](README.md#what-does-a-passing-test-prove). Route a learner to [the scoring exercise](README.md#try-it-in-the-field-guide), a researcher to [the study and its limit](README.md#look-at-a-real-study), a builder to [the checker](README.md#build-a-tool-someone-else-can-check), and a returning reader to [the follow-up](README.md#bring-a-result-back). The report exercise is fictional; the Yassa comparison is one recorded pair, not a general ranking. Refer to `cnid.rs` as a proposed home, not a required step.
 - **Careers or portfolio:** [Roles](README.md#choose-a-role), [study](README.md#free-courses). Match an activity to one work sample and a check.
 - **Measure, code, advise:** [Evaluation](README.md#evaluation-researcher), [engineering](README.md#research-engineer), [policy](README.md#policy-analyst). Scorecard, two-list checker or allocation rule.
 - **Explain, organize, lead:** [Education](README.md#research-educator), [coordination](README.md#research-coordinator), [pilot](README.md#independent-lab-lead). Teach-back, disagreement protocol or small controlled trial.
