@@ -6,7 +6,9 @@
 
 GitHub is a website where people share projects. If this is your first visit, skip the file list above and scroll down to read the whole guide. No account or download needed.
 
-**Jump ahead:** [Six careers](#choose-a-role) · [Free courses](#free-courses) · [Cnid's story](#how-cnid-got-started) · [Compute](#tokens-and-compute) · [Grants](#ai-research-grants-and-support) · [Deadlines](#deadlines-to-watch)
+**Jump ahead:** [Six careers](#choose-a-role) · [Free courses](#free-courses) · [Cnid's story](#how-cnid-got-started) · [Compute](#tokens-and-compute) · [Grants](#ai-research-grants-and-support) · [Deadlines](#deadlines-to-watch) · [Community field notes](#share-what-you-learned)
+
+As you try something, jot down **what you tried, what happened and what you'd tell the next person**. Come back with those three sentences and you can help write the next version of this guide.
 
 ## Your first experiment
 
@@ -30,6 +32,8 @@ Here are six invented reports. A person checked every link first, so you have an
 **Check your answer.** Four reports match exactly: A, D, E and F. The assistant found **five of six broken links**. In B it missed link 3. In C it sent an editor to fix a link that worked.
 
 The scores answer different questions. “How many AI assessments matched the answer key?” counts whole reports. “How many broken links did the AI catch?” counts individual links. Choosing what to measure is part of doing research.
+
+**Your first field note could start here.** Did you count report E as wrong because the links were in a different order? What would you tell someone doing this for the first time? [Share a tip or see what others tried](#share-what-you-learned).
 
 ## Choose a role
 
@@ -101,6 +105,8 @@ In 2023 he started exploring AI independently with Python tools, prompts and con
 
 **The team finished the experiment without being able to answer the original question.** Cnid shares projects openly so others can see where the evidence ends and pick up the next question.
 
+You can pick up a question too. For example, before repeating the Tracer study, how would you check that the history actually got shorter? Try your check on a small example where you already know what changed. [Bring back what you learned](#share-what-you-learned), even if your check failed.
+
 ## From a paper exercise to AI safety
 
 An **agent** is an AI system that can take steps toward a goal, such as opening a report or running a link checker. Its **harness** is the software around the model. It decides which tools the agent can use, what gets recorded and when the agent has to stop.
@@ -142,6 +148,7 @@ A first grant that covers compute can help level the playing field. Instead of c
 2. **During the study:** compare the same model and tasks with and without the check. Use fresh cases the system hasn't seen. Count false success reports, verified completions, unnecessary stops and cost per verified completion. A system that always refuses shouldn't win.
 3. **Share the result:** publish the method, versions, runnable examples, permitted records, costs and limitations. Ask someone else to calculate the scores from your records. Replaying saved results is different from running the model again.
 4. **After the grant:** if the benefit holds at an acceptable cost, try another harness. Otherwise publish the limitation and change or retire the approach. Pick a follow-up you can start without another award.
+5. **Help the next researcher:** return to [the field notes](#share-what-you-learned) with one decision that changed after the study. What did the funding make possible? Which part could someone reproduce for free?
 
 An ordinary link checker alone isn't a case for advanced AI safety funding. Explain who could be harmed, how your study tests that risk and who could use the result.
 
@@ -312,9 +319,33 @@ Keep three totals: what you need, what's eligible and what's still uncovered. Ch
 
 ## Share what you learned
 
-Found a changed deadline? Check the provider's application and FAQ, note the date and explain who the correction affects. Want to tell your story? Describe where you started, one thing you tried, what surprised you and what someone else could do differently. A dead end can save another person a week.
+**A field note is a short account of something you tried yourself.** You can write one after your first exercise, a course, an experiment or a grant decision. You don't need a publication, funding or a successful result.
 
-If you use GitHub, the **Issues** tab is a public place to suggest a correction. Share only material you have permission to publish. Leave out résumés, private applications, budgets and correspondence. See [how to contribute](.github/CONTRIBUTING.md) for the editing workflow.
+**Example from the fictional exercise, not a reader submission:**
+
+> I compared the two lists in report E from left to right. I marked the report wrong even though both lists contained links 1 and 4. Next time I'd decide whether order matters before scoring any reports.
+
+### Bring back a field note
+
+1. [Browse community field notes](https://github.com/cnidrs/ai-researcher-field-guide/issues?q=is%3Aissue%20in%3Atitle%20%22Field%20note%22), including closed discussions. If someone tried the same thing, reply there with what you changed and whether you got the same result. If the list is empty, you can start it.
+2. For a new experience, [open the field note form](https://github.com/cnidrs/ai-researcher-field-guide/issues/new?template=field-note.yml). GitHub calls a public conversation an *issue*. Sign in to post, keep “Field note” in the title and add a few words about your topic. No code or file editing needed.
+3. Answer the three questions below. Choose whether the guide may reuse your note, check the preview for private details, then submit. Save the discussion link so you can come back with an update.
+
+**Prefer to write offline?** Copy these prompts into a notebook. You can use them with a study partner without a GitHub account.
+
+- **I tried…** Which exercise, idea or advice did you try? Where did you start?
+- **I noticed…** What happened? What surprised you or didn't work?
+- **I'd suggest…** What should the next person try, check or avoid?
+
+**Before posting:** your note and GitHub username will be public, even if you choose discussion only. Leave out résumés, applications, private budgets, correspondence and other people's details. Only share work you're allowed to make public.
+
+### How notes change the guide
+
+With your permission, a maintainer can turn your note into a short **Community field note** beside the exercise or decision it helps with. They'll link back to the discussion and credit your chosen handle. A submission doesn't automatically become advice. One person's experience can suggest a test; it can't establish a funder's rules.
+
+If you try a note, reply with **what you kept, what you changed and what happened**. A different result is worth hearing about. If you learn something new later, add a dated update to the same conversation so readers can follow what changed.
+
+**Found a changed deadline or eligibility rule?** [Report a listing correction](https://github.com/cnidrs/ai-researcher-field-guide/issues/new?title=Listing%20correction%3A%20) instead. Include the provider's link, the date you checked and whom it affects. See [how to contribute](.github/CONTRIBUTING.md) for the editing workflow.
 
 The guide welcomes research in science, accessibility, education and the public interest alongside AI safety. No paid placements, referral links or rankings by award size. Inspired by [Hiring Without Whiteboards](https://github.com/poteto/hiring-without-whiteboards). Designed with [GitHub README Designer](https://github.com/cnidrs/github-readme-designer).
 

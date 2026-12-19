@@ -1,4 +1,27 @@
-# Correct a listing or suggest one
+# Contribute to the AI Researcher Field Guide
+
+For a personal experience, [share a field note](../README.md#share-what-you-learned). To change a provider's listing, [suggest a correction](https://github.com/cnidrs/ai-researcher-field-guide/issues/new?title=Listing%20correction%3A%20) with a source. Neither requires editing files.
+
+## Share a field note
+
+[Read earlier notes](https://github.com/cnidrs/ai-researcher-field-guide/issues?q=is%3Aissue%20in%3Atitle%20%22Field%20note%22) or [start a new one](https://github.com/cnidrs/ai-researcher-field-guide/issues/new?template=field-note.yml). An issue and its replies are public. Mention the section you tried, your starting point, what you observed and one next step. A public work sample is optional. Don't identify other people without consent.
+
+If you're following up on someone else's experience, describe what was different in your setup. If you're updating your own, add a dated comment rather than erasing the earlier result. Use the same thread when possible.
+
+### Review a field note
+
+1. **Check consent before editing.** Discussion only, a missing answer or an ambiguous reply means no reuse. Don't quote, summarize or link that note individually in the guide. A comment needs its own author's permission. Never assume that the original author can speak for everyone in a thread.
+2. **Separate the claim from the observation.** Ask what the person actually tried and what a reader could repeat. Identify fictional exercises, saved records and live experiments. When the note mentions a program, check the provider separately before changing the catalog. Leave out confidential details and promotional pitches.
+3. **Place it where it helps.** For an opted-in note, propose a small edit next to the relevant exercise or decision in the README. Use the preferred alias or, if absent, the GitHub handle. Include the date, a link to the public discussion, one limitation and one way to test the observation. Ask the author to confirm any substantive change in meaning.
+4. **Close the loop.** Reply with the merged section link or explain why the note remains a discussion. Invite a follow-up. Leave the thread available for replies. If later attempts disagree, retain the conditions behind each result instead of replacing one account with the other.
+
+Suggested README format for an accepted contribution:
+
+> **Community field note · [public alias] · [month and year]** — In [setting], the contributor tried [action] and observed [result]. This may depend on [condition]. Try [next step]. [Link to the discussion]
+
+Keep four kinds of information distinct: sourced guidance, the maintainer's own experience, community field notes and proposals that haven't been tested. Never present an example as a real submission.
+
+## Correct a listing or suggest one
 
 Help a reader make a decision, even if the decision is to skip a program. No sponsorship, application scraping or affiliate links.
 
@@ -16,9 +39,7 @@ Help a reader make a decision, even if the decision is to skip a program. No spo
 3. Keep the `support_usd` field for monetary amounts only, without thousands separators. Spell out durations elsewhere. Use `cash` for grant programs, not salaries, mentoring, credits or uncertain in-kind support.
 4. Open the changed links signed out. Test both themes, narrow screens and keyboard navigation. Verify that text alone answers the reader's question.
 
-## Share a field note
-
-For the [career guide](../README.md#choose-a-role), describe your own starting point, a task you tried, what surprised you and one thing the next person could do differently. A dead end is useful too. Link to a public work sample if you have permission. Say what happened **in your case** rather than treating it as a promise about a program. Use the public name or handle you want credited. Don't identify other people without consent.
+## Suggest an exercise
 
 If suggesting an exercise, include sample inputs, a way to check the result and a low-cost alternative. Mark fictional data as such. Link course recommendations to their providers and note any prerequisites.
 

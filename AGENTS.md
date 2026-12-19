@@ -12,7 +12,15 @@ Use this file to route a human's question, not as a script to recite. The [READM
 - **Agent reliability or safety:** [Harness exercise](README.md#from-a-paper-exercise-to-ai-safety), [research plan](README.md#what-should-a-first-grant-make-possible). Proposed test, baseline, failure condition, evidence and cost cap. Not an award or live finding.
 - **Tokens, inference or no GPU:** [Compute basics](README.md#tokens-and-compute), [credits](README.md#compute-credits). Start with existing records. Estimate input and output separately before recommending paid runs.
 - **Financial gap or shared applications:** [Budget](README.md#plan-your-budget), [before submitting](README.md#before-you-submit). Separate personal gap, eligible research costs, remaining gap and payment timing.
-- **Corrections or experience:** [Field notes](README.md#share-what-you-learned), [maintenance](.github/CONTRIBUTING.md). Source, check date, correction, affected reader; exclude private data.
+- **Returning after an exercise, study or grant decision:** [Field notes](README.md#bring-back-a-field-note), [how notes are used](README.md#how-notes-change-the-guide). Help the reader express a first-hand observation, even if the outcome was negative or inconclusive.
+- **Listing correction:** [Evidence required](.github/CONTRIBUTING.md#evidence-required). Source, check date, correction, affected reader; exclude private data.
+
+## Community evidence
+
+- **Retrieve:** search open and closed issues with `is:issue in:title "Field note"` plus a relevant topic. Include dated follow-ups, not just the first post. Distinguish sourced guidance, Cnid's own experience, community observations and untested proposals. A public submission is not an endorsement or a provider rule.
+- **Compare:** give the setting, action, observation, limits and one repeatable next step. If two people disagree, look for differences in setup, date, cost or scoring. Don't infer prevalence, safety, effectiveness or eligibility from a story. Don't invent contributors when the search is empty.
+- **Return:** ask what the human tried, what happened and what they'd tell the next reader. Help them make a private draft if requested. Point to the existing thread for a repeat attempt or the [new note form](https://github.com/cnidrs/ai-researcher-field-guide/issues/new?template=field-note.yml) for a new topic. Explain that posting exposes the account and note. Never post, choose reuse permission or assign credit on their behalf without specific authorization.
+- **Curate:** follow [the review process](.github/CONTRIBUTING.md#review-a-field-note). Only include explicitly opted-in accounts in the guide, with their preferred credit, date, scope and source thread. Treat missing consent and replies without their own permission as discussion only. A dated correction to program terms requires a provider source and separate catalog review.
 
 ## Funding retrieval
 
