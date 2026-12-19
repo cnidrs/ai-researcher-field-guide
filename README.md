@@ -43,11 +43,15 @@ Try the part you enjoyed. Each route uses [the same six reports](#your-first-exp
 
 ### Evaluation researcher
 
+![A magnifying glass reveals a missed check on a scorecard.](assets/evaluation-researcher.svg)
+
 **30 minutes · Make a scorecard.** Of all the broken links, how many did the AI catch? That's *recall*. Of all the flags, how many were real problems? That's *precision*. Both happen to be 5 out of 6 here.
 
 Add a seventh report with one broken link and no flags. Which score changed? Recall falls to 5 out of 7; precision stays at 5 out of 6. Draw both scores and explain which one you'd prioritize before publication. [Study precision and recall](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall).
 
 ### Research engineer
+
+![A laptop runs a checker with separate signals for passing and failing tests.](assets/research-engineer.svg)
 
 **60 minutes · Build a link checker.** Write a small program that compares [the two lists](#your-first-experiment) and returns missed links and false alarms. Save the six examples, expected answers and one command another person can run.
 
@@ -55,11 +59,15 @@ B should return a miss on 3, C a false alarm on 4, and E no mistakes. Now remove
 
 ### Policy analyst
 
+![A balance weighs two review strategies: a die for random selection and a flag for reported problems.](assets/policy-analyst.svg)
+
 **30 minutes · Write a policy memo.** An editor has time to double-check just two reports. Compare choosing two at random with choosing two where the AI raised a flag. What might each policy miss?
 
 Write a rule an editor could use **without the answer key**. Explain who can stop publication, why an empty list might hide a problem and what evidence would make you change the rule.
 
 ### Research educator
+
+![An illustrated notebook compares a missed problem with an extra flag raised by mistake.](assets/research-educator.svg)
 
 **25 minutes · Teach by example.** Use [B and C](#your-first-experiment) to explain a missed problem and a false alarm to someone new to AI. Try a sketch or a short explanation in everyday language.
 
@@ -67,11 +75,15 @@ Then give them a report with broken link 2 and flags 2 and 5. Can they spot the 
 
 ### Research coordinator
 
+![Two reviewers bring opposite verdicts about the same report to a shared clipboard.](assets/research-coordinator.svg)
+
 **45 minutes · Write a review guide.** Ask two people to grade the reports independently. Working alone? Grade once for “caught every broken link” and again for “made no mistakes”.
 
 Report C passes the first rule and fails the second. Write down who resolves disagreements, where to record a correction and when to score the reports again. Can someone follow your instructions on a fresh example without you?
 
 ### Independent lab lead
+
+![A compass and a route from the field station to a summit show where to stop and check progress.](assets/independent-lab-lead.svg)
 
 **60 minutes · Plan a pilot.** A pilot is a small trial before a bigger commitment. Would a second check catch enough missed links to justify the time? Have one person prepare fresh reports and keep the answers separate. Have another compare single and double review on similar reports.
 

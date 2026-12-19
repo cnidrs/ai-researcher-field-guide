@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="148" viewBox="0 0 600 148" role="img" aria-labelledby="title desc">
+  <title id="title">Research educator</title>
+  <desc id="desc">An open sketchbook illustrates a missed problem on one page and a false alarm on the other. A pencil points to the extra flag.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="600" height="148" rx="12"/></clipPath>
+    <linearGradient id="wood" x2="0" y2="1">
+      <stop stop-color="#743f48"/><stop offset="1" stop-color="#bc6547"/>
+    </linearGradient>
+    <g id="flag" stroke="#19304a" stroke-width="2.8" stroke-linejoin="round">
+      <path d="M0 10v-24"/>
+      <path d="M0-14 16-8 0-2Z" fill="#f17b47"/>
+    </g>
+    <g id="dot">
+      <circle r="7" fill="#318980" stroke="#19304a" stroke-width="2.5"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#wood)" d="M0 0h600v148H0z"/>
+    <path stroke="#693843" stroke-width="3" d="M0 35h600M0 92h600M0 139h600"/>
+    <path stroke="#e1935c" stroke-width="2" stroke-linecap="round" d="M0 40h137M23 82h52m40 16h59m-166 18h35M448 40h109m-55 8h94M456 99h144m-40 32h40"/>
+    <g transform="translate(60 49)">
+      <ellipse cx="5" cy="8" rx="45" ry="36" fill="#623744"/>
+      <path fill="none" stroke="#ffd58d" stroke-width="10" d="M25-8q27-5 24 12T22 16"/>
+      <circle r="33" fill="#ffc573" stroke="#142b44" stroke-width="3"/>
+      <circle r="24" fill="#653738" stroke="#fff1c9" stroke-width="4"/>
+      <path d="M-17 1q3-15 16-17" fill="none" stroke="#c5784e" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(531 10) rotate(16)">
+      <path fill="#f7c578" stroke="#432f40" stroke-width="3" d="M-28-8h56v59h-56z"/>
+      <path fill="none" stroke="#8b4d39" stroke-width="3" d="M-17 8h32m-32 9h27m-27 9h17"/>
+    </g>
+    <ellipse cx="295" cy="132" rx="177" ry="14" fill="#603341"/>
+    <g stroke="#132c46" stroke-width="3.5" stroke-linejoin="round">
+      <path fill="#217275" d="M134 26q89-16 166 7 78-23 166-7l13 108q-86-9-179 7-93-16-179-7Z"/>
+      <path fill="#f4c883" d="M140 22q89-18 160 7 71-25 160-7l10 105q-89-9-170 10-81-19-170-10z"/>
+      <path fill="#fff5d6" d="M150 16q83-17 150 11 66-28 150-11l9 104q-88-12-159 12-71-24-159-12z"/>
+      <path d="M300 27v105" stroke="#a66949"/>
+      <path d="M291 29v93m18-93v93" stroke="#eed4a0" stroke-width="4"/>
+      <path d="M170 14v28l9-6 9 5V11Z" fill="#e16044" stroke-width="2"/>
+    </g>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke="#9c7152" stroke-width="4" d="M208 34h53m78 0h71"/>
+      <path stroke="#d4ac7a" stroke-width="2" d="M170 69h102m63 0h102"/>
+      <path d="M173 104h67m97 0h56" stroke="#c49768" stroke-width="3"/>
+      <path d="M241 45q19-3 21 9 1 11-18 10-13-1-13-9 0-8 10-10zm156 29q19-8 23 4 4 10-4 17-18 9-27-3-5-11 8-18z" stroke="#c14a35" stroke-width="3"/>
+    </g>
+    <use href="#dot" x="199" y="54"/><use href="#dot" x="246" y="54"/>
+    <use href="#flag" x="194" y="86"/><use href="#dot" x="357" y="54"/>
+    <use href="#flag" x="352" y="86"/><use href="#flag" x="399" y="86"/>
+    <g transform="translate(421 89) rotate(16)" stroke="#122a45" stroke-width="2.5" stroke-linejoin="round">
+      <path d="m0 0 23-8h108v16H23Z" fill="#ffce64"/>
+      <path d="m0 0 23-8v16Z" fill="#ffe3ac"/>
+      <path d="m0 0 8-3v6Z" fill="#122a45"/>
+      <path d="M25 4h93" stroke="#ce722f" stroke-width="4"/>
+      <path fill="#ec785b" d="M128-8h12q7 0 7 8t-7 8h-12z"/>
+      <path fill="#9bd6c7" d="M118-8h10V8h-10z"/>
+    </g>
+  </g>
+</svg>

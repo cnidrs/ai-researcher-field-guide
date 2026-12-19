@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="148" viewBox="0 0 600 148" role="img" aria-labelledby="title desc">
+  <title id="title">Research coordinator</title>
+  <desc id="desc">Two reviewers give opposite verdicts on the same report. Their notes meet on one shared clipboard.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="600" height="148" rx="12"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#183967"/><stop offset="1" stop-color="#99bde0"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h600v148H0z"/>
+    <path fill="#95d4ee" opacity=".35" d="m0 40 67-12 66 4 72-8 41 12zm350-16 50-6 57 4 63-10 80 3z"/>
+    <path stroke="#d2f0ff" stroke-width="2.5" stroke-linecap="round" d="M23 18h.1M53 53h.1M166 13h.1M267 27h.1M340 11h.1M525 35h.1M569 13h.1"/>
+    <path fill="#3c6592" d="m0 55 78 33 38-7 70 22 51-23 47 19 95-26 41 12 67-31 84 28 29-1v39H0z"/>
+    <path fill="#214368" d="m0 84 67 23 171-5 47 13 70-14 94 4 88-7 63-32v82H0z"/>
+    <path fill="#132c4a" d="M0 124q102-20 178-1t145 3q91-17 166-9t111-13v44H0Z"/>
+    <!-- The reviewers face the same evidence, but apply different criteria. -->
+    <g stroke="#0c223d" stroke-width="3" stroke-linejoin="round">
+      <path fill="#c57950" d="M97 105l2-29q-16-37 17-42 36-7 39 23l9 16-9 4q-1 17-18 16l-1 15-17 19Z"/>
+      <path fill="#10263f" d="M99 90Q79 77 82 58 69 51 77 42q-1-13 14-12 8-17 24-11 18-10 27 4 21-3 21 16-1 13-19 11-9-4-17 0l-12 17-6 5-3 17Z"/>
+      <path d="M111 72q-13-15-14-2 0 10 11 11" fill="#c57950"/>
+      <path d="M144 61v4m0 17q4 3 9 1" fill="none" stroke-linecap="round"/>
+      <path d="M69 149q1-35 33-44l32 3q42 1 56 41Z" fill="#67c9bd"/>
+      <path d="M93 98l44 8 10 14-42-5Z" fill="#b2efda"/>
+      <path d="M107 119l8 29m16-25 6 25" fill="none" stroke="#22838b"/>
+      <path d="M494 37q26-14 36 6 9 18-4 37l24 35-51 17-22-59Z" fill="#a2493b"/>
+      <path fill="#ffd09a" d="m499 106-3-36q13-27-16-36-29-7-35 23l-8 16 8 4q2 18 19 16l1 16 16 12Z"/>
+      <path d="M439 47q0-25 29-26 29 0 37 24 5 16-9 40l-8-8-6-14q-21 0-27-17z" fill="#703748"/>
+      <path d="M486 70q10-12 13 0-1 10-11 10" fill="#ffd09a"/>
+      <path d="M446 82q6 3 10 0m0-20v3" fill="none" stroke-linecap="round"/>
+      <path d="M441 59h26q2 16-10 16-11 0-13-16m23 2 19 3" fill="none"/>
+      <path d="M411 149q12-39 48-44l35-5q35 6 42 49Z" fill="#f6a254"/>
+      <path d="M457 100q24 4 43-5l11 13-28 12Z" fill="#ffe2a0"/>
+      <path d="M484 120v29m-39-18-4 18" fill="none" stroke="#a8513e"/>
+    </g>
+    <path d="M234 44h40q26 0 26 24 0-24 26-24h43" stroke="#fff3cc" stroke-width="3" stroke-dasharray="5 5" fill="none"/>
+    <g stroke="#102b48" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M190 25h43q8 0 8 8v22q0 8-8 8h-27l-16 12 2-12q-10 0-10-8V33q0-8 8-8Z" fill="#9aebd2"/>
+      <path d="m201 44 7 7 13-15" stroke-width="5" fill="none"/>
+      <path d="M367 25h43q8 0 8 8v22q0 8-10 8l2 12-16-12h-27q-8 0-8-8V33q0-8 8-8Z" fill="#ffbb8c"/>
+      <path d="m381 37 15 15m0-15-15 15" stroke-width="5"/>
+      <rect x="256" y="66" width="88" height="94" rx="8" fill="#649bda"/>
+      <path fill="#fff6e2" d="M265 75h70v76h-70z"/>
+      <rect x="281" y="61" width="38" height="18" rx="5" fill="#ffcd76"/>
+      <path d="M277 94h45m-45 12h28m-28 12h37m-37 12h18" stroke="#43607e" stroke-width="4"/>
+    </g>
+  </g>
+</svg>

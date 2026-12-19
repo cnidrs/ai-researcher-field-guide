@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="148" viewBox="0 0 600 148" role="img" aria-labelledby="title desc">
+  <title id="title">Evaluation researcher</title>
+  <desc id="desc">Above a moonlit inlet, a magnifying glass reveals a missed check on a scorecard.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="600" height="148" rx="12"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#102b48"/><stop offset="1" stop-color="#59bcac"/>
+    </linearGradient>
+    <linearGradient id="lens" x2=".6" y2="1">
+      <stop stop-color="#baf4ec"/><stop offset="1" stop-color="#fff9de"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h600v112H0z"/>
+    <path fill="#71dbbf" opacity=".27" d="M0 0h205C127 26 153 56 0 67ZM600 12c-98 4-126 45-226 43 130 29 160-18 226-15Z"/>
+    <circle cx="95" cy="50" r="19" fill="#fff3c4"/>
+    <path fill="#79c7bb" d="m24 53 50-4 17 4zm74 7 37-3 21 3z"/>
+    <path fill="none" stroke="#8ccfc3" stroke-dasharray="3 4" d="m423 45 30-24 43 13 28-17 38 12"/>
+    <path stroke="#fff8da" stroke-width="3" stroke-linecap="round" d="M423 45h.1M453 21h.1M496 34h.1M524 17h.1M562 29h.1M52 20h.1M143 29h.1M197 15h.1"/>
+    <path fill="#286077" d="m0 62 49 10 55 19 73-40 73 35 152-5 37-15 59 16 65-36 37 12v51H0Z"/>
+    <path fill="#123d57" d="m0 69 67 23 48 2 80-19 74 23 169-4 46-9 25 3 91-29v50H0Z"/>
+    <path fill="#227476" d="M0 99h600v49H0z"/>
+    <path stroke="#90dacf" stroke-width="2" stroke-linecap="round" d="M19 104h46m13 1h53m-74 13h96m278-11h62m11 12h74m-109 6h46"/>
+    <path stroke="#ffe6a0" stroke-width="3" stroke-linecap="round" d="M84 103h24m-18 5h10m-23 5h25m-8 9h19"/>
+    <path fill="#0c243d" d="m0 106 51 15 67 6 40-5 131 6 162-7 56 13 57-23 36-3v40H0Z"/>
+    <g transform="translate(197 23) rotate(-5 96 60)" stroke="#102b48" stroke-linejoin="round">
+      <rect width="182" height="140" rx="9" fill="#15827d" stroke-width="4"/>
+      <path d="M11 10h159v125H11z" fill="#fff8e8" stroke-width="3"/>
+      <rect x="59" y="-6" width="63" height="23" rx="6" fill="#98e3ce" stroke-width="3"/>
+      <path d="M74 5h32" stroke-width="4" stroke-linecap="round"/>
+      <path d="M24 94h53" stroke-width="2"/>
+      <path fill="#239b91" stroke="none" d="M26 73h12v19H26zm18-35h12v54H44zm18 16h12v38H62z"/>
+      <path d="M25 105h37m-37 9h68" stroke="#9cb3af" stroke-width="4"/>
+      <path d="m94 35 4 4 9-11m-13 29 4 4 9-11m-13 50 4 4 9-11" fill="none" stroke="#007569" stroke-width="4"/>
+      <path d="M116 35h36m-36 22h36m-36 43h36" stroke-width="4"/>
+    </g>
+    <g transform="translate(337 80) rotate(-5)" stroke="#102b48" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m29 27 47 46" stroke-width="23"/>
+      <path d="m38 36 38 37" stroke="#e88e4e" stroke-width="14"/>
+      <path d="m45 36 28 27" stroke="#ffd08a" stroke-width="4"/>
+      <circle r="46" fill="#69cbb9" stroke-width="4"/>
+      <circle r="38" fill="url(#lens)" stroke-width="3"/>
+      <path d="M-30-19h61M-31 19h61" stroke="#8cb6ad" stroke-width="3"/>
+      <path d="M5 0h21" stroke-width="6"/>
+      <path d="m-23-8 16 16m0-16-16 16" stroke="#c74b32" stroke-width="7"/>
+      <path d="M-30-14Q-23-31-7-32" fill="none" stroke="#fff" stroke-width="5"/>
+    </g>
+  </g>
+</svg>
