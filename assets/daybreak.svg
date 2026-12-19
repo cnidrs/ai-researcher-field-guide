@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="206" viewBox="0 0 1280 206" role="img" aria-labelledby="title">
+  <title id="title">The survey boat crosses the inlet at sunrise</title>
+  <defs>
+    <linearGradient id="dawn" x2="0" y2="1">
+      <stop stop-color="#42738e"/><stop offset=".56" stop-color="#fab885"/><stop offset=".69" stop-color="#ffe3ab"/><stop offset=".7" stop-color="#6cafad"/><stop offset="1" stop-color="#1a5674"/>
+    </linearGradient>
+    <radialGradient id="sun"><stop stop-color="#fff8c7"/><stop offset="1" stop-color="#ffcb75" stop-opacity="0"/></radialGradient>
+    <path id="gull" d="M-17-4Q-7-7 0 0 4-9 16-10 6-6 1 4-5-3-17-4" fill="#16304b"/>
+    <clipPath id="window"><rect width="1280" height="206" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#window)">
+    <path fill="url(#dawn)" d="M0 0h1280v206H0z"/>
+    <circle cx="818" cy="105" r="119" fill="url(#sun)"/>
+    <circle cx="818" cy="105" r="47" fill="#fff4bf"/>
+    <path fill="#ffd8a5" d="m479 76 98-7 77 3 41 6zm228 26 91-4 39 5zm140-20 105-15 56 4 88 10zm-93 35 121-5 73 7z"/>
+    <path fill="#827d90" d="M0 141V30l213 40 77-12 131 39 46-12 115 33 73-9 94 32zm783 0 104-24 27 3 83-33 47 11 142-57 94 12v88z"/>
+    <path fill="#365976" d="M0 26 147 65l67-9 124 46 87 3 140 36H0zm875 115 94-21 46 1 102-49 26 3 137-54v120z"/>
+    <path fill="#13364f" d="M0 1 160 68l87 6 101 47 94 8 83 19-214 5-176-12H0zm1019 144 84-22 47-5 130-63v93z"/>
+    <path fill="none" stroke="#ffe7ae" stroke-width="4" stroke-linecap="round" d="M733 144h153m-105 7h68m-119 6h78m10 6h54m-112 8h70m-43 7h19m12 9h66m-119 9h40"/>
+    <path fill="#88c9be" d="m117 162 300-3-115 5zm422-11 147-4-60 5zm392 9 266-7-183 9zm-39 23 99-7-42 7z"/>
+    <g transform="translate(501 130)">
+      <path fill="#b2e2cc" d="m-189 61 200-24 32 8z"/>
+      <path fill="#0a233c" d="m0 32 76-4-15 17H10zm15-20h35l8 20H13z"/>
+      <path fill="#ffae6b" d="M12 10h41v4H12zm-7 26 65-4-5 4-57 4z"/>
+      <path fill="#ffecaa" d="M19 17h12v10H18zm16 0h12l5 10H35z"/>
+      <path stroke="#0a233c" stroke-width="2.5" d="M30 10V-9m-8 7h17"/>
+      <path fill="#d64f3b" d="M31-10 50-6 31-3z"/>
+    </g>
+    <path fill="#0a213b" d="m0 121 88 21 110 33 191 31H0zm1003 85 97-17 39-22 64-3 77-37v79z"/>
+    <use xlink:href="#gull" x="399" y="45"/><use xlink:href="#gull" transform="translate(459 32) scale(.72)"/><use xlink:href="#gull" transform="translate(492 54) scale(.52)"/>
+  </g>
+</svg>

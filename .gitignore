@@ -1,0 +1,16 @@
+# Working files, not application materials. Keep personal documents outside this tree.
+.env
+.env.*
+private/
+applications/
+*.local.*
+*.log
+.DS_Store
+Thumbs.db
+node_modules/
+/.local/
+*.pdf
+*.delivery.json
+*.finalize-summary.json
+*.receipt.json
+*.review/

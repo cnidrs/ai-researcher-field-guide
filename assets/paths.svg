@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="552" height="510.59999999999997" viewBox="0 0 400 370" role="img" aria-labelledby="title desc">
+  <title id="title">What would you try?</title>
+  <desc id="desc">Evaluate: Scorecard. Build: Link checker. Advise: Policy memo. Teach: Worked example. Coordinate: Review guide. Lead: Pilot plan.</desc>
+  <rect width="400" height="370" rx="10" fill="#fff8ea"/>
+  <path d="M0 10Q0 0 10 0H390Q400 0 400 10V47H0Z" fill="#102b48"/>
+  <path d="M275 46L310 24 320 29 344 17 359 25 370 21 400 35V47H275Z" fill="#30667c"/>
+  <path d="M295 47L337 30 350 36 383 24 400 29V47Z" fill="#1b465d"/>
+  <path d="M299 17l18-9 22 3 18-5" fill="none" stroke="#8bd5cc" stroke-dasharray="2 2"/>
+  <path d="M299 17h.1M317 8h.1M339 11h.1M357 6h.1" stroke="#fff2b6" stroke-width="3" stroke-linecap="round"/>
+  <path d="M18 23V333" stroke="#63778e" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" font-size="19" fill="#152b44">
+  <g transform="translate(0 73)">
+    <path d="M18 0H34" stroke="#577487" stroke-width="1.8"/>
+    <circle cx="18" cy="0" r="3" fill="#09655f"/>
+    <g transform="translate(39 -20)" stroke="#09655f" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="#99dfd2" d="M5 29V17h5v12zm9 0V7h5v22z"/>
+    <circle cx="24" cy="22" r="10" fill="#fff"/><path d="m31 29 6 6m-18-12 4 3 6-8"/></g>
+    <text x="89" y="6" font-weight="700" fill="#09655f">Evaluate</text>
+    <path d="M200 0h19m-6-6 6 6-6 6" fill="none" stroke="#09655f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="232" y="6">Scorecard</text>
+  </g>
+  <g transform="translate(0 125)">
+    <path d="M18 0H34" stroke="#577487" stroke-width="1.8"/>
+    <circle cx="18" cy="0" r="3" fill="#09655f"/>
+    <g transform="translate(39 -20)" stroke="#09655f" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="34" height="28" rx="4" fill="#99dfd2"/>
+    <path fill="#fff" d="M3 14h34v16q0 4-4 4H7q-4 0-4-4Z"/>
+    <path d="M8 10h1m4 0h1m-1 10-5 4 5 4m14-8 5 4-5 4m-5-10-4 12"/></g>
+    <text x="89" y="6" font-weight="700" fill="#09655f">Build</text>
+    <path d="M200 0h19m-6-6 6 6-6 6" fill="none" stroke="#09655f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="232" y="6">Link checker</text>
+  </g>
+  <g transform="translate(0 177)">
+    <path d="M18 0H34" stroke="#577487" stroke-width="1.8"/>
+    <circle cx="18" cy="0" r="3" fill="#954413"/>
+    <g transform="translate(39 -20)" stroke="#954413" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 5v29M6 13l28-4M12 35h16M9 13 3 25h12Zm22-3-6 12h12Z"/>
+    <path fill="#ffd18a" d="M2 25h14q-7 11-14 0Zm22-3h14q-7 11-14 0Z"/>
+    <circle cx="20" cy="11" r="3" fill="#fff"/></g>
+    <text x="89" y="6" font-weight="700" fill="#954413">Advise</text>
+    <path d="M200 0h19m-6-6 6 6-6 6" fill="none" stroke="#954413" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="232" y="6">Policy memo</text>
+  </g>
+  <g transform="translate(0 229)">
+    <path d="M18 0H34" stroke="#577487" stroke-width="1.8"/>
+    <circle cx="18" cy="0" r="3" fill="#954413"/>
+    <g transform="translate(39 -20)" stroke="#954413" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="#ffd18a" d="M3 10q10-2 17 4 7-6 17-4v23q-9-3-17 2-8-5-17-2Z"/>
+    <path fill="#fff" d="M20 14q6-7 14-8v22q-8 0-14 7-6-7-14-7V6q8 1 14 8Z"/>
+    <path d="M20 14v21m-10-21 6 3m-6 3 6 3m8-6 6-3m-6 9 6-3"/></g>
+    <text x="89" y="6" font-weight="700" fill="#954413">Teach</text>
+    <path d="M200 0h19m-6-6 6 6-6 6" fill="none" stroke="#954413" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="232" y="6">Worked example</text>
+  </g>
+  <g transform="translate(0 281)">
+    <path d="M18 0H34" stroke="#577487" stroke-width="1.8"/>
+    <circle cx="18" cy="0" r="3" fill="#245487"/>
+    <g transform="translate(39 -20)" stroke="#245487" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="5" fill="#b7caff"/>
+    <circle cx="30" cy="10" r="5" fill="#b7caff"/>
+    <path d="M2 26q0-9 8-9t8 9m4 0q0-9 8-9t8 9"/>
+    <rect x="9" y="22" width="22" height="14" rx="3" fill="#fff"/><path d="m15 29 4 3 6-7"/></g>
+    <text x="89" y="6" font-weight="700" fill="#245487">Coordinate</text>
+    <path d="M200 0h19m-6-6 6 6-6 6" fill="none" stroke="#245487" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="232" y="6">Review guide</text>
+  </g>
+  <g transform="translate(0 333)">
+    <path d="M18 0H34" stroke="#577487" stroke-width="1.8"/>
+    <circle cx="18" cy="0" r="3" fill="#245487"/>
+    <g transform="translate(39 -20)" stroke="#245487" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m2 35 10-15 4 5 8-12 14 22Z" fill="#b7caff"/>
+    <path d="m10 35 6-10m8-12V3l12 4-12 4" fill="#fff"/>
+    <path d="m19 21 4 2 3-3 5 4"/></g>
+    <text x="89" y="6" font-weight="700" fill="#245487">Lead</text>
+    <path d="M200 0h19m-6-6 6 6-6 6" fill="none" stroke="#245487" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="232" y="6">Pilot plan</text>
+  </g>
+  <circle cx="18" cy="23" r="6" fill="#ffca85"/>
+  <text x="39" y="30" font-size="21" font-weight="700" fill="#fff8ea">What would you try?</text>
+  </g>
+</svg>

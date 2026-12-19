@@ -1,0 +1,325 @@
+# AI Researcher Field Guide
+
+![A lamp glows in a coastal research station as a survey boat follows the stars out to sea.](assets/station.svg)
+
+**You can start researching AI without spending money.** The first experiment on this page takes five minutes and a piece of paper. You don't need to know how to code.
+
+GitHub is a website where people share projects. If this is your first visit, skip the file list above and scroll down to read the whole guide. No account or download needed.
+
+**Jump ahead:** [Six careers](#choose-a-role) · [Free courses](#free-courses) · [Cnid's story](#how-cnid-got-started) · [Compute](#tokens-and-compute) · [Grants](#ai-research-grants-and-support) · [Deadlines](#deadlines-to-watch)
+
+## Your first experiment
+
+An AI assistant says, “I checked all six reports.” Your team wants to publish them. **Would you trust that every broken link was found?**
+
+Here are six invented reports. A person checked every link first, so you have an answer key. The numbers identify links within each report. In B, for example, links 1 and 3 are broken, but the assistant only caught link 1.
+
+| Report | Actually broken | AI flagged |
+| :--- | :--- | :--- |
+| A | 2 | 2 |
+| B | 1, 3 | 1 |
+| C | None | 4 |
+| D | 3 | 3 |
+| E | 1, 4 | 4, 1 |
+| F | None | None |
+
+1. Count the reports where the two lists match. Order doesn't matter.
+2. Count the individual broken links the assistant caught.
+3. Find one mistake that would waste an editor's time and one that would leave a reader stranded.
+
+**Check your answer.** Four reports match exactly: A, D, E and F. The assistant found **five of six broken links**. In B it missed link 3. In C it sent an editor to fix a link that worked.
+
+The scores answer different questions. “How many AI assessments matched the answer key?” counts whole reports. “How many broken links did the AI catch?” counts individual links. Choosing what to measure is part of doing research.
+
+## Choose a role
+
+Try the part you enjoyed. Each route uses [the same six reports](#your-first-experiment) and leaves you with a small example of your work. Only the engineering exercise calls for code.
+
+![Evaluate with a scorecard, build a checker, advise with a policy memo, teach by example, coordinate a review or lead a pilot.](assets/paths.svg)
+
+### Evaluation researcher
+
+**30 minutes · Make a scorecard.** Of all the broken links, how many did the AI catch? That's *recall*. Of all the flags, how many were real problems? That's *precision*. Both happen to be 5 out of 6 here.
+
+Add a seventh report with one broken link and no flags. Which score changed? Recall falls to 5 out of 7; precision stays at 5 out of 6. Draw both scores and explain which one you'd prioritize before publication. [Study precision and recall](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall).
+
+### Research engineer
+
+**60 minutes · Build a link checker.** Write a small program that compares [the two lists](#your-first-experiment) and returns missed links and false alarms. Save the six examples, expected answers and one command another person can run.
+
+B should return a miss on 3, C a false alarm on 4, and E no mistakes. Now remove the AI's record for F. The answer should be “unknown”. An empty list records that the assistant reported no problems. A missing record tells you nothing.
+
+### Policy analyst
+
+**30 minutes · Write a policy memo.** An editor has time to double-check just two reports. Compare choosing two at random with choosing two where the AI raised a flag. What might each policy miss?
+
+Write a rule an editor could use **without the answer key**. Explain who can stop publication, why an empty list might hide a problem and what evidence would make you change the rule.
+
+### Research educator
+
+**25 minutes · Teach by example.** Use [B and C](#your-first-experiment) to explain a missed problem and a false alarm to someone new to AI. Try a sketch or a short explanation in everyday language.
+
+Then give them a report with broken link 2 and flags 2 and 5. Can they spot the false alarm on 5? If not, revise your example and try again. [Learn to write for an audience](https://developers.google.com/tech-writing/one/audience).
+
+### Research coordinator
+
+**45 minutes · Write a review guide.** Ask two people to grade the reports independently. Working alone? Grade once for “caught every broken link” and again for “made no mistakes”.
+
+Report C passes the first rule and fails the second. Write down who resolves disagreements, where to record a correction and when to score the reports again. Can someone follow your instructions on a fresh example without you?
+
+### Independent lab lead
+
+**60 minutes · Plan a pilot.** A pilot is a small trial before a bigger commitment. Would a second check catch enough missed links to justify the time? Have one person prepare fresh reports and keep the answers separate. Have another compare single and double review on similar reports.
+
+Agree on a time limit per extra error caught before starting. Record misses, false alarms and time. If the second pass catches nothing, say so. Decide whether to stop, change the test or try it on more reports.
+
+**Try working together.** The engineer can give a checker to the evaluator. The educator can turn the analyst's memo into a lesson. Share a sample, one limitation and one question with a reviewer. These exercises are for practice, not answers to any program's application.
+
+## Free courses
+
+You can start with the exercise above and study what you need as you go. BlueDot's [course catalog](https://bluedot.org/courses) is free. A course place isn't a cash award.
+
+| If you want to… | Start here |
+| :--- | :--- |
+| Learn at your own pace, without a technical background | [The Future of AI](https://bluedot.org/courses/future-of-ai) |
+| Decide which problem to work on | [AGI Strategy](https://bluedot.org/courses/agi-strategy) |
+| Study policy and institutions without a technical qualification | [Frontier AI Governance](https://bluedot.org/courses/ai-governance) |
+| Study safety once you understand how models learn, including gradient descent | [Technical AI Safety](https://bluedot.org/courses/technical-ai-safety) |
+| Publish a project in 25 hours over five weeks | [Technical AI Safety Project Sprint](https://bluedot.org/courses/technical-ai-safety-project). Graduates get priority; equivalent knowledge counts. |
+
+## How Cnid got started
+
+[Cnid.rs](https://github.com/cnidrs) studied computer science at WGU. At Team Liquid, he built dashboards for esports analysts. At FedEx Dataworks, he worked on software that predicted delivery dates and later helped build a platform that connected AI models with tools.
+
+In 2023 he started exploring AI independently with Python tools, prompts and conversations with models. His public projects offer three questions you can borrow:
+
+**Can I trace an answer back to its source?** Cnid co-developed [Trellis](https://github.com/cnidrs/trellis). It lets a model inspect parts of a large document collection and links conclusions to the passages behind them.
+
+**What does a higher score mean?** Cnid created [Yassa](https://github.com/cnidrs/yassa) to compare how AI agents perform with different instructions and skills. In one coding study, an agent using a skill passed 66 of 87 tests, compared with 64 without it. The two extra passes came from error-message wording. They didn't show that the math was more accurate.
+
+**Did the event I wanted to study actually happen?** [Tracer](https://github.com/cnidrs/tracer/blob/main/research/23-managed-observation-results.md) asked whether an agent could recover exact records after its working history was shortened. The team ran three sessions with extra history and three comparison sessions. None of the longer sessions showed the signal the team had chosen to start the recovery test.
+
+**The team finished the experiment without being able to answer the original question.** Cnid shares projects openly so others can see where the evidence ends and pick up the next question.
+
+## From a paper exercise to AI safety
+
+An **agent** is an AI system that can take steps toward a goal, such as opening a report or running a link checker. Its **harness** is the software around the model. It decides which tools the agent can use, what gets recorded and when the agent has to stop.
+
+Imagine the checker stopped halfway through report B. If the agent still says “all clear”, an editor might publish a broken report. That gap between what the agent claims and what someone can verify is a safety question you can study.
+
+![Check the agent's claim against the tool record. Complete evidence confirms the check ran. Missing evidence means pause for review.](assets/check.svg)
+
+**Try a change on paper.** Make two copies of the [six reports](#your-first-experiment). Remove the AI's record for F from both. On one copy, treat a missing record as an empty list. On the other, mark it “needs review”. Count how often each rule claims success without evidence and how much extra review it creates.
+
+Checking that a tool finished won't catch the wrong answers in B and C. To test accuracy, you still need an independent answer key. That's a useful limit to write down before spending money on model runs.
+
+## Tokens and compute
+
+**You can follow this path for free.** Start with the paper exercise, read published studies, check someone else's results and write down a question of your own. If a paid tool is out of reach, you can still do useful work. Some experiments will need more resources later.
+
+**Tokens** are the pieces of text a model reads and writes. A word might be one token or several. **Compute** is the processing work needed to run a model. You might pay a service for the tokens you use or rent time on a powerful chip called a GPU.
+
+Your needs depend on the question. Checking a saved answer by hand uses no new model tokens. Asking a model to read long reports, make several attempts and review each answer can use many more than a short conversation.
+
+**A worked example.** Suppose reading one report takes 800 input tokens and writing the answer takes 200 output tokens.
+
+| Experiment | Estimated tokens |
+| :--- | :--- |
+| Check six reports once each (6 runs) | 4,800 in and 1,200 out |
+| Check six reports using two methods, three times each (36 runs) | 28,800 in and 7,200 out |
+
+These are examples, not minimums. Before scaling up, measure a small sample, allow for retries and set a spending limit.
+
+More compute gives you room to repeat a surprising result, test more cases or compare another model. **It doesn't make you smarter or your conclusion more reliable by itself.** If your test rewards the wording of an error message, paying to run it a thousand times still won't tell you whether the math is right.
+
+A first grant that covers compute can help level the playing field. Instead of choosing between paying out of pocket and dropping a useful comparison, you can run it and let someone else check the evidence. Start with the question you couldn't afford to answer. Then look for [compute credits](#compute-credits) or a [small project grant](#pilot-grants) that covers that specific cost.
+
+## What should a first grant make possible?
+
+**We're exploring funding ourselves.** This is our proposed plan, not a claim that we've won a grant. The goal is one study another person can rerun and enough evidence to choose the next question.
+
+1. **Before funding:** choose a question. For example, does checking tool records reduce false success reports without blocking useful work? Define success, failure, missing evidence and a cost limit before comparing anything.
+2. **During the study:** compare the same model and tasks with and without the check. Use fresh cases the system hasn't seen. Count false success reports, verified completions, unnecessary stops and cost per verified completion. A system that always refuses shouldn't win.
+3. **Share the result:** publish the method, versions, runnable examples, permitted records, costs and limitations. Ask someone else to calculate the scores from your records. Replaying saved results is different from running the model again.
+4. **After the grant:** if the benefit holds at an acceptable cost, try another harness. Otherwise publish the limitation and change or retire the approach. Pick a follow-up you can start without another award.
+
+An ordinary link checker alone isn't a case for advanced AI safety funding. Explain who could be harmed, how your study tests that risk and who could use the result.
+
+## AI research grants and support
+
+![The survey boat crosses the inlet at sunrise.](assets/daybreak.svg)
+
+**18 cash programs** plus research support, credits, fellowships and training. A grant pays for approved work. A fellowship usually gives you a place in a program and may include pay. Credits cover a specific service. Start with the cost you need covered.
+
+| I need… | Start here |
+| :--- | :--- |
+| A small first award | [Pilot grants](#pilot-grants) |
+| Support for a benchmark or open tool | [Research software](#research-software) |
+| Funding for alignment experiments | [AI safety research](#ai-safety-research) |
+| Income while I switch fields | [Career support](#career-support) |
+| A first project and a mentor | [Mentorship](#mentorship) |
+| Funding for a team | [New labs](#new-labs) |
+| GPUs or model access | [Compute credits](#compute-credits) |
+| A place to learn for free | [Free courses](#free-courses) |
+
+**[Compare all 32 options](data/directory.csv)** · [Upcoming deadlines](#deadlines-to-watch) · [Plan your budget](#plan-your-budget)
+
+Checked **19 December 2026** · USD unless noted · A listed program isn't necessarily accepting applications today. Check the provider before drafting. Programs sharing an intake are not separate chances to fund the same work.
+
+**No university affiliation?** [Research Software Catalyst](https://researchsoftwarecatalyst.fund/apply/) accepts informal teams. [AI Village](https://theaidigest.org/village/data-exploration-grant) seeks independent researchers. [Iliad](https://www.iliad.ac/opportunity/open-call-fund-your-bet) welcomes unconventional backgrounds. Each asks for a different kind of evidence.
+
+## Deadlines to watch
+
+| Apply by | Opportunity |
+| :--- | :--- |
+| **20 Dec 2026** | [AGI Strategy](https://bluedot.org/courses/agi-strategy) · free cohort |
+| **27 Dec 2026** | [Technical AI Safety](https://bluedot.org/courses/technical-ai-safety) · [Project Sprint](https://bluedot.org/courses/technical-ai-safety-project) · [Frontier AI Governance](https://bluedot.org/courses/ai-governance) |
+| **30 Dec 2026** | [PRISM](https://prism-research.org/) · priority deadline for unpaid research mentorship |
+| **31 Dec 2026** | [Research Software Catalyst](https://researchsoftwarecatalyst.fund/apply/) · open research software, up to $50,000 |
+| **End of 2026** | [Short Timelines Orientation Fund](https://bluedot.org/grants/stof) · cash for a change of direction |
+| **8 Jan 2027** | [PRISM](https://prism-research.org/) · final application date |
+| **10 Jan 2027** | [Technical AI Safety](https://bluedot.org/courses/technical-ai-safety) · six-week part-time option |
+| **13 Jan 2027** | [SPAR](https://www.sparai.org/) · remote mentoring, Anywhere on Earth deadline |
+| **24 Jan 2027** | [Deep Field](https://bluedot.org/programs/deep-field) · March cohort in San Francisco |
+| **31 Jan 2027** | [Corrigibility Research Fund](https://corrigibilityresearch.org/fund/) · public proposals |
+| **28 Feb 2027** | [Claude Corps](https://www.anthropic.com/claude-corps/fellow) · salaried US placement, not a research grant |
+
+## Pilot grants
+
+**[AI Village Data Exploration](https://theaidigest.org/village/data-exploration-grant) · $1,000 on delivery**\
+Investigate a question using AI Village's agent records. Rolling review. Send a human-written 200-word pitch and a work sample. The first stage takes about 10–20 hours. Deliver one page and your analysis code. A separate $5,000 essay stage is competitive, not automatic.
+
+**[1517 Medici Project](https://www.1517fund.com/medici) · at least $1,000 per project**\
+Students and people who left school in North America can pitch a new project in a five-minute video without starting a company. Coursework and admissions projects don't qualify.
+
+**[Awesome Foundation](https://www.awesomefoundation.org/en/faq.html) · usually $1,000 or local equivalent**\
+Pick a chapter that serves the people your tool would help. Most review monthly; rules vary. A local public workshop or hands-on project is a better fit than personal expenses. [Choose a chapter](https://www.awesomefoundation.org/en/submissions/new).
+
+**[BlueDot Rapid Grants](https://bluedot.org/grants/rapid) · up to $20,000**\
+For individuals exploring or testing an AI safety idea. Time, living costs, tools, compute and travel can qualify. Check payment restrictions by country. Show what you can finish with the money and what you would do without it.
+
+**[Emergent Ventures](https://www.mercatus.org/emergent-ventures) · amount not specified**\
+For an original idea with potential for broad social impact, including work outside AI safety. Worldwide, ages 13+. One application per applicant and project. AI assistance is limited to proofreading.
+
+**[Manifund](https://manifund.org/about/open-call) · public fundraising**\
+Set a minimum and a deadline for an eligible public-benefit project. Donors must collectively meet the minimum. Skip this route if you cannot describe the project publicly.
+
+**[BlueDot Media Grants](https://bluedot.org/grants/media) · $20,000–$200,000**\
+For 6–12 months of AI risk communication. You need a body of work and an audience. The intended audience should be mainly in the US; the creator can live elsewhere. Public funding disclosure is required.
+
+## Research software
+
+| If you're building… | Check this first |
+| :--- | :--- |
+| Tests for AI-assisted scientific software | **[Research Software Catalyst](https://researchsoftwarecatalyst.fund/apply/) · up to $50,000.** Individuals, informal teams and nonprofits worldwide, subject to US sanctions. No LLCs or other for-profits. |
+| A public benchmark for AI doing AI research | **[Alphabell](https://alphabell.com/grants) · rolling, budget by project.** Show how the work improves AI research itself. Publish useful results even if the experiment fails. |
+| Tools that let users work without a dominant platform | **[FUTO Microgrants](https://futo.tech/grants) · $1,000–$5,000 once.** Explain what a user can control independently. Confirm payee and country eligibility before relying on it. |
+
+**Is Catalyst a fit?** The fund wants trustworthy research software, not just a faster coding assistant. For example, a team might publish tests that catch AI-generated analysis code silently dropping missing values, alongside a reference dataset and reproduction instructions.
+
+Plan three to six months of work and at most five pages for the proposal. The [scope](https://researchsoftwarecatalyst.fund/what-we-fund/) and [FAQ](https://researchsoftwarecatalyst.fund/faq/) cover licensing and eligible costs. Release software under an OSI-approved license and other outputs under CC BY or CC0. Confirm rights to source material before promising a release.
+
+## AI safety research
+
+**[Corrigibility Research Fund](https://corrigibilityresearch.org/fund/) · typically $5,000–$35,000**\
+Study whether AI systems remain open to human correction. Mention corrigibility in your [Lightcone Commons](https://www.lightconecommons.com/) application. Treat it as **public**. Awards must serve a charitable purpose.
+
+**[AI Risk Mitigation Fund](https://www.airiskfund.com/grantmaking-process) · round-based**\
+Also uses Lightcone Commons. Submit once per project in a round, not once per fund. Explain the risk, your evidence and how additional funding would help.
+
+**[CLR Fund](https://longtermrisk.org/grantmaking/) · rolling**\
+Individuals can apply. Show how the research addresses extreme suffering risks from advanced AI. Ordinary agent reliability alone is unlikely to fit.
+
+**[Survival and Flourishing Fund](https://survivalandflourishing.fund/speculation-grants) · rolling speculation grants**\
+Independent researchers need a fiscal sponsor agreement **before applying**. Do not rely on a fixed decision date. Check the separate eligibility rules for companies.
+
+### Support without a fixed award
+
+- **[Iliad](https://www.iliad.ac/opportunity/open-call-fund-your-bet)** welcomes independent researchers. Use one or two pages to describe a neglected alignment question, the next 6–12 months and evidence that would change your mind. Support could be money, advice or collaborators.
+- **[AI Alignment Foundation](https://www.aialignmentfoundation.org/approach/apply)** offers funding and engineering support. Affiliation is optional. Describe a new approach in up to 500 words and identify a test engineers could run in a week or two.
+
+## Career support
+
+**[Claude Corps](https://www.anthropic.com/claude-corps/fellow) · $85,000 salary for a year**\
+Full-time nonprofit placement for people at the very start of a career. No degree required. Applicants must be 18+ by the start, eligible to work in the US without sponsorship and willing to relocate. This pays for work at the host, not an independent project.
+
+**[BlueDot Career Transition](https://bluedot.org/grants/career-transition) · usually $20,000–$200,000**\
+For a person moving full-time into safety work. This is **not compatible with keeping a full- or part-time job**. Bring work samples, a concrete transition plan and milestones. Calculate your own funding gap before looking at the ceiling.
+
+**[BlueDot Deep Field](https://bluedot.org/programs/deep-field) · eight weeks in person**\
+The March round runs **8 March–30 April 2027** in San Francisco. Flights, housing and food are covered. A $10,000 stipend depends on immigration status. Request the separate follow-on transition grant in the fellowship application if eligible. Write your answers without AI.
+
+**[Short Timelines Orientation Fund](https://bluedot.org/grants/stof) · typically $20,000–$50,000**\
+Up to three months to rethink and start work that could reduce risk sooner if advanced AI arrives quickly. A poor fit if your existing plan would stay the same. The provider says this call closes at the end of 2026.
+
+## Mentorship
+
+**[PRISM](https://prism-research.org/) · remote, unpaid, 20+ hours a week**\
+Spend 16 weeks working with a mentor toward a paper, 31 January–23 May 2027. You can keep a job if you have the time. Read the [FAQ](https://prism-research.org/faqs) before committing. Do not budget for a stipend.
+
+**[SPAR](https://www.sparai.org/) · remote, 18+, no degree required, usually 5–40 hours a week**\
+Choose among mentor-proposed projects. The spring round runs **8 February–10 May 2027**. Participation is voluntary. Approved expenses can be covered; only some hosts offer stipends. Check time zones and sanctions restrictions.
+
+**Writing rule:** SPAR allows AI for project discovery and high-level feedback, not drafting, translation, rewriting or polishing free responses. See the FAQ for assistive technology accommodations.
+
+## New labs
+
+| If your next milestone is… | Consider… |
+| :--- | :--- |
+| Test a new safety project over 6–12 months | [BlueDot Seed](https://bluedot.org/grants/seed) · **$20,000–$200,000** for founders. Solo founders can apply. One award per project. |
+| Start research, training or infrastructure addressing risks from advanced AI | [EA Funds · Transformative AI Fund](https://funds.effectivealtruism.org/funds/transformative-ai) · typically **$10,000–$150,000**. Rolling; individuals and organizations can apply. |
+| Help other people enter AI safety work | [Coefficient Giving · Capacity building](https://coefficientgiving.org/funds/navigating-transformative-ai/funding-for-work-that-builds-capacity-to-address-risks-from-transformative-ai/) · rolling. Propose training or field-building activities, not your own career switch. |
+
+Two people working on one pilot? Show each person's role and cost in one budget. Disclose related applications and ask the funder how to handle any overlap.
+
+## Compute credits
+
+An **API** lets a program send a request to a model and get an answer back. API credits cover that service. GPU credits let you rent computing hardware to run your own workload.
+
+**[Modal for Builders](https://modal.com/builders) · typically $1,000–$5,000 in compute credits**\
+For a specific project that needs GPUs or batch jobs. Estimate the workload, not just the dollar amount: runs × hours per run × hourly rate. Venture-backed companies should use the separate startup route.
+
+**[OpenAI Researcher Access](https://openai.com/form/researcher-access-program/) · up to $1,000 in API credits**\
+For responsible deployment, societal impact and risk research in supported countries. Applications are reviewed in March, June, September and December. Credits last 12 months. They cannot pay rent or buy a GPU.
+
+## Plan your budget
+
+Use a private notebook or spreadsheet. Keep **what you need to live**, **what the research costs** and **what the funder will pay for** separate. You don't have to post your budget here.
+
+| Monthly calculation | Your amount |
+| :--- | ---: |
+| Housing and utilities | |
+| Groceries, transportation and essential bills | |
+| Childcare, elder care and other dependent support | |
+| Health coverage and out-of-pocket care | |
+| Other recurring costs and annual bills divided by 12 | |
+| Subtract reliable contributions and income the award allows | |
+| **Remaining monthly need, no lower than zero** | |
+
+Multiply the monthly gap by the number of months. Check how a change in work hours would affect care costs and benefits. Price the research separately: computing time, storage, review, tools and one-time expenses. Subtract confirmed support only once, from the costs it can cover.
+
+**Example:** two months of research need $300 in computing time and $200 for review. A $100 credit that covers that computing bill leaves $400 to find. An unrelated credit leaves all $500. Neither number includes living costs.
+
+Keep three totals: what you need, what's eligible and what's still uncovered. Check payment timing and ask a qualified adviser about taxes or changes to benefits if relevant. Don't assume a grant will reimburse family expenses.
+
+## Before you submit
+
+1. **Check fit.** Read the application and its rules. Check who can receive payment, location, deadline and time zone, work commitments, start date, permitted expenses and payment schedule. If a degree isn't mentioned, don't assume eligibility.
+2. **Check writing rules.** If the program prohibits AI-written responses, start from a blank document and write your own answers. Check rules on editing and translation too.
+3. **Show your work.** Choose something a reviewer can check in five minutes. Say what you built, what you observed and what you still can't claim. Credit collaborators, sources and AI assistance. Include a case where your preferred approach lost. Keep private material private.
+4. **Protect the collaboration.** List people, hours, equipment, other applications and award periods. Ask about overlaps in writing. Don't budget the same hours twice or count credits as income.
+5. **Keep a record.** Save the receipt, decision date and reporting requirements privately.
+
+## Share what you learned
+
+Found a changed deadline? Check the provider's application and FAQ, note the date and explain who the correction affects. Want to tell your story? Describe where you started, one thing you tried, what surprised you and what someone else could do differently. A dead end can save another person a week.
+
+If you use GitHub, the **Issues** tab is a public place to suggest a correction. Share only material you have permission to publish. Leave out résumés, private applications, budgets and correspondence. See [how to contribute](.github/CONTRIBUTING.md) for the editing workflow.
+
+The guide welcomes research in science, accessibility, education and the public interest alongside AI safety. No paid placements, referral links or rankings by award size. Inspired by [Hiring Without Whiteboards](https://github.com/poteto/hiring-without-whiteboards). Designed with [GitHub README Designer](https://github.com/cnidrs/github-readme-designer).
+
+[Back to the first experiment](#your-first-experiment) · [Funding directory](#ai-research-grants-and-support) · [Index for AI assistants](AGENTS.md)
+
+## License
+
+The [MIT License](LICENSE) covers this guide's original writing, catalog, illustrations and code. Linked resources retain their own terms.

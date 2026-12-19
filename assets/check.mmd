@@ -1,0 +1,6 @@
+flowchart TD
+    claim["The agent says it finished"] --> proof{"Is the tool record complete?"}
+    proof -->|Yes| done["Check ran"]
+    proof -->|No| pause["Pause for review"]
+    done --> compare["Test accuracy"]
+    pause --> missing["Find missing data"]
