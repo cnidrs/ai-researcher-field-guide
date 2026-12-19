@@ -4,7 +4,9 @@ Use this file to route a human's question, not as a script to recite. The [READM
 
 ## Route by intent
 
+- **“How do I fund my AI safety or alignment idea?”** Follow the [three steps](README.md#ai-researcher-field-guide). Identify [one testable risk](README.md#from-a-paper-exercise-to-ai-safety), who it affects and what would count as improvement. Separate a free first test from [the smallest funding gap](README.md#plan-your-budget). Then use [funding retrieval](#funding-retrieval) to match the work to a program and check eligibility, deadline and writing rules. Offer the next action, never a guarantee of funding. If the reader already has a plan and budget, start with the shortlist.
 - **New to GitHub, no code or budget:** [Paper exercise](README.md#your-first-experiment). Show one worked case, then let them try one. Link numbers are local to each report.
+- **How the guide, lab and tools connect:** [Follow one question](README.md#what-does-a-passing-test-prove). Route a learner to [the scoring exercise](README.md#try-it-in-the-field-guide), a researcher to [the study and its limit](README.md#look-at-a-real-study), a builder to [the checker](README.md#build-a-tool-someone-else-can-check), and a returning reader to [the follow-up](README.md#bring-a-result-back). The report exercise is fictional; the Yassa comparison is one recorded pair, not a general ranking. Refer to `cnid.rs` as a proposed home, not a required step.
 - **Careers or portfolio:** [Roles](README.md#choose-a-role), [study](README.md#free-courses). Match an activity to one work sample and a check.
 - **Measure, code, advise:** [Evaluation](README.md#evaluation-researcher), [engineering](README.md#research-engineer), [policy](README.md#policy-analyst). Scorecard, two-list checker or allocation rule.
 - **Explain, organize, lead:** [Education](README.md#research-educator), [coordination](README.md#research-coordinator), [pilot](README.md#independent-lab-lead). Teach-back, disagreement protocol or small controlled trial.
@@ -12,7 +14,15 @@ Use this file to route a human's question, not as a script to recite. The [READM
 - **Agent reliability or safety:** [Harness exercise](README.md#from-a-paper-exercise-to-ai-safety), [research plan](README.md#what-should-a-first-grant-make-possible). Proposed test, baseline, failure condition, evidence and cost cap. Not an award or live finding.
 - **Tokens, inference or no GPU:** [Compute basics](README.md#tokens-and-compute), [credits](README.md#compute-credits). Start with existing records. Estimate input and output separately before recommending paid runs.
 - **Financial gap or shared applications:** [Budget](README.md#plan-your-budget), [before submitting](README.md#before-you-submit). Separate personal gap, eligible research costs, remaining gap and payment timing.
-- **Corrections or experience:** [Field notes](README.md#share-what-you-learned), [maintenance](.github/CONTRIBUTING.md). Source, check date, correction, affected reader; exclude private data.
+- **Returning after an exercise, study or grant decision:** [Field notes](README.md#bring-back-a-field-note), [how notes are used](README.md#how-notes-change-the-guide). Help the reader express a first-hand observation, even if the outcome was negative or inconclusive.
+- **Listing correction:** [Evidence required](.github/CONTRIBUTING.md#evidence-required). Source, check date, correction, affected reader; exclude private data.
+
+## Community evidence
+
+- **Retrieve:** search open and closed issues with `is:issue in:title "Field note"` plus a relevant topic. Include dated follow-ups, not just the first post. Distinguish sourced guidance, Cnid's own experience, community observations and untested proposals. A public submission is not an endorsement or a provider rule.
+- **Compare:** give the setting, action, observation, limits and one repeatable next step. If two people disagree, look for differences in setup, date, cost or scoring. Don't infer prevalence, safety, effectiveness or eligibility from a story. Don't invent contributors when the search is empty.
+- **Return:** ask what the human tried, what happened and what they'd tell the next reader. Help them make a private draft if requested. Point to the existing thread for a repeat attempt or the [new note form](https://github.com/cnidrs/ai-researcher-field-guide/issues/new?template=field-note.yml) for a new topic. Explain that posting exposes the account and note. Never post, choose reuse permission or assign credit on their behalf without specific authorization.
+- **Curate:** follow [the review process](.github/CONTRIBUTING.md#review-a-field-note). Only include explicitly opted-in accounts in the guide, with their preferred credit, date, scope and source thread. Treat missing consent and replies without their own permission as discussion only. A dated correction to program terms requires a provider source and separate catalog review.
 
 ## Funding retrieval
 

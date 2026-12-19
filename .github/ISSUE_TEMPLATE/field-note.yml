@@ -1,0 +1,53 @@
+name: Share a field note
+description: Tell the next reader what you tried and what happened. A few sentences are enough.
+title: "Field note: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This conversation and your GitHub username will be public.** Leave out résumés, applications, private messages, budgets, account details and other people's information. Share only your own experience and material you have permission to publish.
+
+        Keep “Field note” in the title and add your topic. A first attempt, a dead end or a result that surprised you is welcome. For a follow-up, you can also reply to the original note.
+  - type: textarea
+    id: tried
+    attributes:
+      label: What did you try?
+      description: Name the exercise, course, project or decision. If you followed another note, mention its issue number.
+      placeholder: I tried scoring the six reports on paper.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What happened?
+      description: Describe what you saw, including anything that didn't work or that you still can't tell.
+      placeholder: I got two different scores depending on whether I counted whole reports or individual links.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What would you tell the next reader?
+      description: Suggest one step to try or a question someone else could test.
+      placeholder: Write down what you are counting before you look at the answers.
+    validations:
+      required: true
+  - type: dropdown
+    id: reuse
+    attributes:
+      label: May we include your note in the guide?
+      description: Both choices post a public issue. Inclusion in the guide is optional and subject to review.
+      options:
+        - "Discussion only. Please don't include my note in the guide."
+        - "Yes. You may adapt my note for the MIT-licensed guide and link back to this public issue."
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Preferred public credit (optional)
+      description: If you chose yes, we will use your GitHub handle unless you give another public alias here. The issue link still identifies your GitHub account.
+  - type: markdown
+    attributes:
+      value: |
+        Check your note for private details before submitting. Save the link and come back with a dated comment if your results change or someone tries your idea.

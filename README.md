@@ -1,12 +1,22 @@
 # AI Researcher Field Guide
 
+**Hey! Got an AI safety or alignment idea? Let’s find funding for it.**
+
+Follow these three steps to turn your idea into a project you can pitch:
+
+1. **[Pick one question to test](#from-a-paper-exercise-to-ai-safety).** What could go wrong, who would it affect, and how would you know if your idea helped?
+2. **[Price the smallest useful experiment](#plan-your-budget).** What can you try for free? What would paid time, computing power or a second reviewer let you do next?
+3. **[Find a grant that fits](#ai-research-grants-and-support).** Match the work to a funder. Check who can apply, [when it’s due](#deadlines-to-watch) and [what the application allows](#before-you-submit).
+
 ![A lamp glows in a coastal research station as a survey boat follows the stars out to sea.](assets/station.svg)
 
-**You can start researching AI without spending money.** The first experiment on this page takes five minutes and a piece of paper. You don't need to know how to code.
+**Still looking for an idea?** [Try your first experiment](#your-first-experiment) with five minutes and a piece of paper. You can start for free, without writing code.
 
-GitHub is a website where people share projects. If this is your first visit, skip the file list above and scroll down to read the whole guide. No account or download needed.
+New to GitHub? Skip the file list above and scroll down. The whole guide is on this page, with no account or download needed.
 
-**Jump ahead:** [Six careers](#choose-a-role) · [Free courses](#free-courses) · [Cnid's story](#how-cnid-got-started) · [Compute](#tokens-and-compute) · [Grants](#ai-research-grants-and-support) · [Deadlines](#deadlines-to-watch)
+[Six careers](#choose-a-role) · [Free courses](#free-courses) · [See the research](#what-does-a-passing-test-prove) · [Build a tool](#research-engineer) · [Tokens and compute](#tokens-and-compute)
+
+**Coming back?** [Share a field note](#share-what-you-learned) about what you tried, what happened and what you'd tell the next person.
 
 ## Your first experiment
 
@@ -31,6 +41,36 @@ Here are six invented reports. A person checked every link first, so you have an
 
 The scores answer different questions. “How many AI assessments matched the answer key?” counts whole reports. “How many broken links did the AI catch?” counts individual links. Choosing what to measure is part of doing research.
 
+Look again at report E. If you compared the lists from left to right, you might have marked a correct answer wrong. Now imagine using that score to decide which AI system to trust.
+
+## What does a passing test prove?
+
+**The field guide, the lab and the tools meet at questions like this one.** You can explore it from any of three starting points.
+
+### Try it in the field guide
+
+Score the [six reports](#your-first-experiment) a second time, but now require the links to appear in the same order. The score drops from **4 of 6 to 3 of 6**, even though the assistant found exactly the same links. What would the editor have to ask for to make order matter?
+
+### Look at a real study
+
+In [a recorded Yassa comparison](https://github.com/cnidrs/yassa/blob/374ca3a796e1b136d314ae343ed3ad3500c88700/README.md#live-evidence), two AI agents each rebuilt the same software once. One used an extra set of instructions called Dovetail. It passed **66 of 87 tests**. The other passed **64**.
+
+Both programs rejected the same invalid input. Two tests expected the error message to include the word “square”. One program described the same requirement in different words. That explained the entire gap. This comparison didn't show that either program was better at the math.
+
+**Open question:** Would the difference persist if the tests accepted different wording but still caught incorrect behavior? A new test would be a follow-up study, not a reason to change the original scores.
+
+### Build a tool someone else can check
+
+Try the [research engineer exercise](#research-engineer). Give your checker two examples: a correct list in a different order, and a list with a missing link. It should accept the first and catch the second. If you prefer working on paper, write the cases and trade them with someone who codes.
+
+[Yassa](https://github.com/cnidrs/yassa) is a tool for running comparisons like these. [Trellis](https://github.com/cnidrs/trellis) tackles a different part of the work: tracing a conclusion back to its sources. [Tracer](https://github.com/cnidrs/tracer) shows what happens when an experiment can't answer its question. [Read how Cnid got started](#how-cnid-got-started).
+
+### Bring a result back
+
+What if a checker accepts a list with the same link repeated twice? [Leave a field note](#share-what-you-learned) with the input, the result you expected and what actually happened. Another reader can try it, a builder can turn it into a test, and a researcher can investigate when that mistake matters.
+
+**The idea for `cnid.rs`:** give each research question a home where you can try an exercise, inspect the evidence, find the tool and see what other people discovered. For now, you can follow that path here on GitHub.
+
 ## Choose a role
 
 Try the part you enjoyed. Each route uses [the same six reports](#your-first-experiment) and leaves you with a small example of your work. Only the engineering exercise calls for code.
@@ -39,11 +79,15 @@ Try the part you enjoyed. Each route uses [the same six reports](#your-first-exp
 
 ### Evaluation researcher
 
+![A magnifying glass reveals a missed check on a scorecard.](assets/evaluation-researcher.svg)
+
 **30 minutes · Make a scorecard.** Of all the broken links, how many did the AI catch? That's *recall*. Of all the flags, how many were real problems? That's *precision*. Both happen to be 5 out of 6 here.
 
 Add a seventh report with one broken link and no flags. Which score changed? Recall falls to 5 out of 7; precision stays at 5 out of 6. Draw both scores and explain which one you'd prioritize before publication. [Study precision and recall](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall).
 
 ### Research engineer
+
+![A laptop runs a checker with separate signals for passing and failing tests.](assets/research-engineer.svg)
 
 **60 minutes · Build a link checker.** Write a small program that compares [the two lists](#your-first-experiment) and returns missed links and false alarms. Save the six examples, expected answers and one command another person can run.
 
@@ -51,11 +95,15 @@ B should return a miss on 3, C a false alarm on 4, and E no mistakes. Now remove
 
 ### Policy analyst
 
+![A balance weighs two review strategies: a die for random selection and a flag for reported problems.](assets/policy-analyst.svg)
+
 **30 minutes · Write a policy memo.** An editor has time to double-check just two reports. Compare choosing two at random with choosing two where the AI raised a flag. What might each policy miss?
 
 Write a rule an editor could use **without the answer key**. Explain who can stop publication, why an empty list might hide a problem and what evidence would make you change the rule.
 
 ### Research educator
+
+![An illustrated notebook compares a missed problem with an extra flag raised by mistake.](assets/research-educator.svg)
 
 **25 minutes · Teach by example.** Use [B and C](#your-first-experiment) to explain a missed problem and a false alarm to someone new to AI. Try a sketch or a short explanation in everyday language.
 
@@ -63,11 +111,15 @@ Then give them a report with broken link 2 and flags 2 and 5. Can they spot the 
 
 ### Research coordinator
 
+![Two reviewers bring opposite verdicts about the same report to a shared clipboard.](assets/research-coordinator.svg)
+
 **45 minutes · Write a review guide.** Ask two people to grade the reports independently. Working alone? Grade once for “caught every broken link” and again for “made no mistakes”.
 
 Report C passes the first rule and fails the second. Write down who resolves disagreements, where to record a correction and when to score the reports again. Can someone follow your instructions on a fresh example without you?
 
 ### Independent lab lead
+
+![A compass and a route from the field station to a summit show where to stop and check progress.](assets/independent-lab-lead.svg)
 
 **60 minutes · Plan a pilot.** A pilot is a small trial before a bigger commitment. Would a second check catch enough missed links to justify the time? Have one person prepare fresh reports and keep the answers separate. Have another compare single and double review on similar reports.
 
@@ -95,11 +147,13 @@ In 2023 he started exploring AI independently with Python tools, prompts and con
 
 **Can I trace an answer back to its source?** Cnid co-developed [Trellis](https://github.com/cnidrs/trellis). It lets a model inspect parts of a large document collection and links conclusions to the passages behind them.
 
-**What does a higher score mean?** Cnid created [Yassa](https://github.com/cnidrs/yassa) to compare how AI agents perform with different instructions and skills. In one coding study, an agent using a skill passed 66 of 87 tests, compared with 64 without it. The two extra passes came from error-message wording. They didn't show that the math was more accurate.
+**What does a higher score mean?** Cnid created [Yassa](https://github.com/cnidrs/yassa) to compare how AI agents perform with different instructions and skills. The [two-test difference](#look-at-a-real-study) is an example of why he looks at individual failures before interpreting the total.
 
 **Did the event I wanted to study actually happen?** [Tracer](https://github.com/cnidrs/tracer/blob/main/research/23-managed-observation-results.md) asked whether an agent could recover exact records after its working history was shortened. The team ran three sessions with extra history and three comparison sessions. None of the longer sessions showed the signal the team had chosen to start the recovery test.
 
 **The team finished the experiment without being able to answer the original question.** Cnid shares projects openly so others can see where the evidence ends and pick up the next question.
+
+You can pick up a question too. For example, before repeating the Tracer study, how would you check that the history actually got shorter? Try your check on a small example where you already know what changed. [Bring back what you learned](#share-what-you-learned), even if your check failed.
 
 ## From a paper exercise to AI safety
 
@@ -142,6 +196,7 @@ A first grant that covers compute can help level the playing field. Instead of c
 2. **During the study:** compare the same model and tasks with and without the check. Use fresh cases the system hasn't seen. Count false success reports, verified completions, unnecessary stops and cost per verified completion. A system that always refuses shouldn't win.
 3. **Share the result:** publish the method, versions, runnable examples, permitted records, costs and limitations. Ask someone else to calculate the scores from your records. Replaying saved results is different from running the model again.
 4. **After the grant:** if the benefit holds at an acceptable cost, try another harness. Otherwise publish the limitation and change or retire the approach. Pick a follow-up you can start without another award.
+5. **Help the next researcher:** return to [the field notes](#share-what-you-learned) with one decision that changed after the study. What did the funding make possible? Which part could someone reproduce for free?
 
 An ordinary link checker alone isn't a case for advanced AI safety funding. Explain who could be harmed, how your study tests that risk and who could use the result.
 
@@ -312,9 +367,33 @@ Keep three totals: what you need, what's eligible and what's still uncovered. Ch
 
 ## Share what you learned
 
-Found a changed deadline? Check the provider's application and FAQ, note the date and explain who the correction affects. Want to tell your story? Describe where you started, one thing you tried, what surprised you and what someone else could do differently. A dead end can save another person a week.
+**A field note is a short account of something you tried yourself.** You can write one after your first exercise, a course, an experiment or a grant decision. You don't need a publication, funding or a successful result.
 
-If you use GitHub, the **Issues** tab is a public place to suggest a correction. Share only material you have permission to publish. Leave out résumés, private applications, budgets and correspondence. See [how to contribute](.github/CONTRIBUTING.md) for the editing workflow.
+**Example from the fictional exercise, not a reader submission:**
+
+> I compared the two lists in report E from left to right. I marked the report wrong even though both lists contained links 1 and 4. Next time I'd decide whether order matters before scoring any reports.
+
+### Bring back a field note
+
+1. [Browse community field notes](https://github.com/cnidrs/ai-researcher-field-guide/issues?q=is%3Aissue%20in%3Atitle%20%22Field%20note%22), including closed discussions. If someone tried the same thing, reply there with what you changed and whether you got the same result. If the list is empty, you can start it.
+2. For a new experience, [open the field note form](https://github.com/cnidrs/ai-researcher-field-guide/issues/new?template=field-note.yml). GitHub calls a public conversation an *issue*. Sign in to post, keep “Field note” in the title and add a few words about your topic. No code or file editing needed.
+3. Answer the three questions below. Choose whether the guide may reuse your note, check the preview for private details, then submit. Save the discussion link so you can come back with an update.
+
+**Prefer to write offline?** Copy these prompts into a notebook. You can use them with a study partner without a GitHub account.
+
+- **I tried…** Which exercise, idea or advice did you try? Where did you start?
+- **I noticed…** What happened? What surprised you or didn't work?
+- **I'd suggest…** What should the next person try, check or avoid?
+
+**Before posting:** your note and GitHub username will be public, even if you choose discussion only. Leave out résumés, applications, private budgets, correspondence and other people's details. Only share work you're allowed to make public.
+
+### How notes change the guide
+
+With your permission, a maintainer can turn your note into a short **Community field note** beside the exercise or decision it helps with. They'll link back to the discussion and credit your chosen handle. A submission doesn't automatically become advice. One person's experience can suggest a test; it can't establish a funder's rules.
+
+If you try a note, reply with **what you kept, what you changed and what happened**. A different result is worth hearing about. If you learn something new later, add a dated update to the same conversation so readers can follow what changed.
+
+**Found a changed deadline or eligibility rule?** [Report a listing correction](https://github.com/cnidrs/ai-researcher-field-guide/issues/new?title=Listing%20correction%3A%20) instead. Include the provider's link, the date you checked and whom it affects. See [how to contribute](.github/CONTRIBUTING.md) for the editing workflow.
 
 The guide welcomes research in science, accessibility, education and the public interest alongside AI safety. No paid placements, referral links or rankings by award size. Inspired by [Hiring Without Whiteboards](https://github.com/poteto/hiring-without-whiteboards). Designed with [GitHub README Designer](https://github.com/cnidrs/github-readme-designer).
 

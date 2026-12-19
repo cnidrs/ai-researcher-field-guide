@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="148" viewBox="0 0 600 148" role="img" aria-labelledby="title desc">
+  <title id="title">Policy analyst</title>
+  <desc id="desc">At sunset, a brass balance weighs two ways to select reports for review: a random draw or a warning flag.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="600" height="148" rx="12"/></clipPath>
+    <linearGradient id="sunset" x2="0" y2="1">
+      <stop stop-color="#814862"/><stop offset=".51" stop-color="#f69160"/><stop offset="1" stop-color="#ffdf9c"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="600" height="148" fill="url(#sunset)"/>
+    <circle cx="300" cy="70" r="64" fill="#ffe8af" opacity=".5"/>
+    <circle cx="300" cy="70" r="52" fill="#fff6ce"/>
+    <path fill="#ffca8e" d="m0 43 51-6 58 5zm80-17 26-6 72 4zm313 4 119-10 64 6zm28 19 48-3 83 6z"/>
+    <path fill="#99576a" d="m0 55 44 1 40 24 42-16 28 20 53-5 58 21 125-19 51 11 69-34 18 6 72-35v86H0Z"/>
+    <path fill="#554968" d="m0 65 61 18 32 1 65 20 63-13 76 20 70-9 56-8 31 8 76-24 70-8v54H0Z"/>
+    <path fill="#40617b" d="M0 108h600v40H0z"/>
+    <path stroke="#ffb679" stroke-width="2" stroke-linecap="round" d="M188 112h212m-204 7h150m-108 7h98m-21-5h47m-166 10h168"/>
+    <path fill="#152e48" d="M0 88l45 19 28 2 42 12 65-6 29 13 41 5h135l94-17 48-2 73-22v56H0Z"/>
+    <path fill="#10233d" d="M184 136h232l33 12H147z"/>
+    <g fill="#ffc46b" stroke="#142941" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+      <path d="m288 119 8-94h8l8 94z"/>
+      <path d="m267 129 10-10h46l10 10z"/>
+      <rect x="254" y="128" width="92" height="9" rx="4"/>
+      <path d="m164 42 135-20 136 8v7l-135-6-136 18z"/>
+      <path d="m300 10 10 16-10 15-10-15z"/>
+      <circle cx="300" cy="26" r="3" fill="#142941" stroke="none"/>
+      <path d="m124 102 44-56 44 56m176-12 44-56 44 56" fill="none" stroke-width="3"/>
+      <circle cx="168" cy="46" r="5"/><circle cx="432" cy="34" r="5"/>
+      <g transform="rotate(-11 168 86)">
+        <rect x="151" y="69" width="34" height="34" rx="6" fill="#fff8e9"/>
+        <path d="M160 78h.1m8 8h.1m8 8h.1" stroke-width="6"/>
+      </g>
+      <path d="M428 89V48" fill="none"/>
+      <path d="M428 49q9-6 17 0t17 0v18q-9 6-17 0t-17 0z" fill="#d94b37" stroke-width="3"/>
+      <path d="M116 102h104c-6 26-98 26-104 0zm264-12h104c-6 26-98 26-104 0z"/>
+      <path d="M132 109h72m192-12h72" stroke="#ffecb2" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

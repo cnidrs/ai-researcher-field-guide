@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="148" viewBox="0 0 600 148" role="img" aria-labelledby="title desc">
+  <title id="title">Independent lab lead</title>
+  <desc id="desc">A compass and a dotted route connect a coastal base camp to a flagged summit, with a checkpoint along the way.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="600" height="148" rx="12"/></clipPath>
+    <linearGradient id="morning" x2="0" y2="1">
+      <stop stop-color="#213c72"/><stop offset=".68" stop-color="#739ed4"/><stop offset="1" stop-color="#ffdb9e"/>
+    </linearGradient>
+    <path id="pine" d="M0 0v-6h-11l7-9h-5l6-9h-3l7-18 6 18H4l6 9H5l7 9H2v6Z"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#morning)" d="M0 0h600v116H0z"/>
+    <circle cx="452" cy="70" r="43" fill="#fff0b7"/>
+    <path d="m0 45 71-8 63 6zm116-19 36-6 73 1 37 5zm66 14 45-7 53 6zm269 15 47-5 42 4 60-6v9z" fill="#b6deef"/>
+    <path d="M268 18h.1M305 43h.1M344 12h.1M508 12h.1M547 31h.1" stroke="#fff8cf" stroke-width="3" stroke-linecap="round"/>
+    <path fill="#557fae" d="m0 86 47-26 79 34 78-37 38 18 43-20 59 35 69 3 74-20 52 11 61-25v75H0Z"/>
+    <path fill="#b2cde2" d="m154 81 50-24 38 18-34-7-5 6-11-4zm89-6 42-20 29 17-27-7-6 5-5-4z"/>
+    <path fill="#487c9f" d="M0 98h600v50H0z"/>
+    <path d="M110 105h102m-45 6h66m-30-10h46m225 22h89" stroke="#99cfda" stroke-width="2"/>
+    <path fill="#214c79" d="m0 64 79 22 59 32 104-22 34-16 36 10 55-36 31-16 54 41 14-5 34 22 34 12 66-21v61H0Z"/>
+    <path fill="#4272a3" d="m398 38 15 39-9 16 30 34 31-2 15-25-28-21z"/>
+    <path fill="#cbebef" d="m326 81 41-27 31-16 54 41-28-11-5 7-21-24-17 19-1-10-15 10 1-6Z"/>
+    <path fill="#0e304e" d="m0 101 82 17 97-8 39 13 87-16 41 18 83-24 55 28 116-24v43H0Z"/>
+    <g fill="#0c233d">
+      <use href="#pine" transform="translate(6 137) scale(1.75)"/>
+      <use href="#pine" transform="translate(137 144) scale(1.28)"/>
+      <use href="#pine" transform="translate(150 143) scale(.79)"/>
+      <use href="#pine" transform="translate(484 141) scale(.83)"/>
+      <use href="#pine" transform="translate(506 143) scale(1.38)"/>
+      <use href="#pine" transform="translate(535 147) scale(2.04)"/>
+      <use href="#pine" transform="translate(562 144) scale(1.57)"/>
+      <use href="#pine" transform="translate(589 140) scale(2.4)"/>
+    </g>
+    <path d="M0 123q108-10 188 10t151-1q93-18 167 1l94-18v33H0Z" fill="#0c233d"/>
+    <g stroke="#112a47" stroke-width="3" stroke-linejoin="round">
+      <path d="M398 40V8" fill="none"/>
+      <path d="M398 9q10-6 22-1t20-1l-1 17q-10 6-20 0t-21 1Z" fill="#ff8d56"/>
+      <path d="M164 127v-25h48v25z" fill="#e9844d"/>
+      <path d="M186 127v-25l12-12 14 12v25Z" fill="#ffcb73"/>
+      <path d="M156 104l15-17h28l19 17h-7l-13-11-11 11Z" fill="#163551"/>
+      <path d="M169 112h10v8h-10z" fill="#fff9b9" stroke="none"/>
+      <path d="M195 127v-15h8v15Z" fill="#592f40" stroke="none"/>
+    </g>
+    <path d="M219 126q39-1 45-16 5-13 35-12 34 1 44-11t42-11l13-20" stroke="#ffda84" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="4 7" fill="none"/>
+    <g stroke="#122a46" stroke-width="3" fill="#ffd577">
+      <circle cx="219" cy="126" r="5.5"/><circle cx="299" cy="98" r="7"/><circle cx="398" cy="56" r="5"/>
+    </g>
+    <g transform="translate(78 84) rotate(-18)" stroke="#0a223d" stroke-width="3" stroke-linejoin="round">
+      <circle cy="-55" r="9" fill="none" stroke-width="5"/>
+      <circle cy="4" r="49" fill="#9a6645"/>
+      <circle r="49" fill="#ffcf7d"/>
+      <circle r="40" fill="#fff7dc"/>
+      <path d="M0-38v7M38 0h-7M0 38v-7M-38 0h7M-27-27l5 5M27-27l-5 5M27 27l-5-5M-27 27l5-5" fill="none" stroke-width="2.5"/>
+      <path d="m0-29 10 29h-20Z" fill="#e85c44"/>
+      <path d="m0 29 10-29h-20Z" fill="#74cbbf"/>
+      <circle r="5" fill="#ffce7b"/>
+    </g>
+  </g>
+</svg>
