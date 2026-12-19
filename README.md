@@ -1,14 +1,20 @@
 # AI Researcher Field Guide
 
+**Hey! Got an AI safety or alignment idea? Let’s find funding for it.**
+
+Follow these three steps to turn your idea into a project you can pitch:
+
+1. **[Pick one question to test](#from-a-paper-exercise-to-ai-safety).** What could go wrong, who would it affect, and how would you know if your idea helped?
+2. **[Price the smallest useful experiment](#plan-your-budget).** What can you try for free? What would paid time, computing power or a second reviewer let you do next?
+3. **[Find a grant that fits](#ai-research-grants-and-support).** Match the work to a funder. Check who can apply, [when it’s due](#deadlines-to-watch) and [what the application allows](#before-you-submit).
+
 ![A lamp glows in a coastal research station as a survey boat follows the stars out to sea.](assets/station.svg)
 
-**You can start researching AI without spending money.** The first experiment on this page takes five minutes and a piece of paper. You don't need to know how to code.
+**Still looking for an idea?** [Try your first experiment](#your-first-experiment) with five minutes and a piece of paper. You can start for free, without writing code.
 
-GitHub is a website where people share projects. If this is your first visit, skip the file list above and scroll down to read the whole guide. No account or download needed.
+New to GitHub? Skip the file list above and scroll down. The whole guide is on this page, with no account or download needed.
 
-**Start here:** [Try the experiment](#your-first-experiment) · [See the research](#what-does-a-passing-test-prove) · [Build a tool](#research-engineer)
-
-**Find support:** [Six careers](#choose-a-role) · [Free courses](#free-courses) · [Compute](#tokens-and-compute) · [Grants](#ai-research-grants-and-support) · [Deadlines](#deadlines-to-watch)
+[Six careers](#choose-a-role) · [Free courses](#free-courses) · [See the research](#what-does-a-passing-test-prove) · [Build a tool](#research-engineer) · [Tokens and compute](#tokens-and-compute)
 
 **Coming back?** [Share a field note](#share-what-you-learned) about what you tried, what happened and what you'd tell the next person.
 
