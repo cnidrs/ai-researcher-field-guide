@@ -14,7 +14,7 @@ Follow these three steps to turn your idea into a project you can pitch:
 
 New to GitHub? Skip the file list above and scroll down. The whole guide is on this page, with no account or download needed.
 
-[Six careers](#choose-a-role) · [Free courses](#free-courses) · [See the research](#what-does-a-passing-test-prove) · [Build a tool](#research-engineer) · [Tokens and compute](#tokens-and-compute)
+[Six careers](#choose-a-role) · [BlueDot courses](#free-courses) · [Cohort dates](#bluedot-calendar) · [See the research](#what-does-a-passing-test-prove) · [Build a tool](#research-engineer) · [Tokens and compute](#tokens-and-compute)
 
 **Coming back?** [Share a field note](#share-what-you-learned) about what you tried, what happened and what you'd tell the next person.
 
@@ -129,15 +129,80 @@ Agree on a time limit per extra error caught before starting. Record misses, fal
 
 ## Free courses
 
-You can start with the exercise above and study what you need as you go. BlueDot's [course catalog](https://bluedot.org/courses) is free. A course place isn't a cash award.
+**BlueDot Impact · Checked 21 December 2026.** You can read the [first AGI Strategy lesson](https://bluedot.org/courses/agi-strategy/1/1) today. Applying for a place in a discussion group is a separate step. If you already know what you want to test, you can [look for funding](#bluedot-grants) without taking a course first.
 
-| If you want to… | Start here |
+[Cohort dates](#bluedot-calendar) · [Application rules](#applying-in-your-own-words) · [What to do after a course](#from-a-course-to-a-public-project)
+
+### Which course fits your next step?
+
+| If you're thinking… | Start here |
 | :--- | :--- |
-| Learn at your own pace, without a technical background | [The Future of AI](https://bluedot.org/courses/future-of-ai) |
-| Decide which problem to work on | [AGI Strategy](https://bluedot.org/courses/agi-strategy) |
-| Study policy and institutions without a technical qualification | [Frontier AI Governance](https://bluedot.org/courses/ai-governance) |
-| Study safety once you understand how models learn, including gradient descent | [Technical AI Safety](https://bluedot.org/courses/technical-ai-safety) |
-| Publish a project in 25 hours over five weeks | [Technical AI Safety Project Sprint](https://bluedot.org/courses/technical-ai-safety-project). Graduates get priority; equivalent knowledge counts. |
+| “I want to understand what AI can do.” | [The Future of AI](https://bluedot.org/courses/future-of-ai) · 90 minutes, self-paced. No application or technical background required. |
+| “I care about safety. Which problem should I work on?” | [AGI Strategy](https://bluedot.org/courses/agi-strategy) · 25 hours. Compare risks and possible responses, then draft a plan. |
+| “I want to know how to test a model.” | [Technical AI Safety](https://bluedot.org/courses/technical-ai-safety) · 30 hours. Study training, evaluations, interpretability and control. |
+| “I want to shape decisions about AI.” | [Frontier AI Governance](https://bluedot.org/courses/ai-governance) · about 40 hours. Write briefings, simulate oversight and defend a position. No prior BlueDot course or technical qualification required. |
+| “I'm ready to make something others can inspect.” | [Technical AI Safety Project Sprint](https://bluedot.org/courses/technical-ai-safety-project) · five weeks with weekly check-ins. [Check the workload](#from-a-course-to-a-public-project) before committing. |
+
+### Inside AGI Strategy
+
+If you're unsure where to contribute, start here. AGI means *artificial general intelligence*. The course asks what might happen as AI systems become capable across many kinds of work, and which decisions we can still influence.
+
+The [intensive and part-time groups](https://bluedot.org/courses/agi-strategy) cover the same material. Each of five units takes about **three hours of reading and writing plus a two-hour Zoom discussion** with a facilitator and roughly eight peers. That's five hours a day for five days or five hours a week for five weeks. BlueDot uses your availability to match groups across time zones. You can also [study independently](https://blog.bluedot.org/p/is-the-agi-strategy-course-right-for-you).
+
+| Unit | What you'll work through |
+| :--- | :--- |
+| 1 · [The race to AGI](https://bluedot.org/courses/agi-strategy/1/1) | Identify what you want AI to improve and [what people should keep deciding](https://bluedot.org/courses/agi-strategy/1/2). In the [Hugging Face case discussion](https://bluedot.org/courses/agi-strategy/1/4), consider how incentives and authority change what a researcher, executive, official or public representative can do. |
+| 2 · [Drivers of progress](https://bluedot.org/courses/agi-strategy/2/1) | Pick a specific capability and examine what could accelerate or slow its development. |
+| 3 · [Pathways to harm](https://bluedot.org/courses/agi-strategy/3/1) | Compare how people could lose control of AI, concentrate power or misuse a system. What would have to happen for each risk to materialize? |
+| 4 · [Strategies for the transition](https://bluedot.org/courses/agi-strategy/4/1) | Compare ways to reduce those risks and ask which objections could change your view. |
+| 5 · [Start contributing](https://bluedot.org/courses/agi-strategy/5/1) | Choose a focus, investigate it and draft a [personal action plan](https://bluedot.org/courses/agi-strategy/5/3). |
+
+**A question from Cnid's first reading:** how can a person choose between learning a skill and handing a task to an assistant? Someone might want help learning to check a report today and want the assistant to do the checking tomorrow. In neither case have they asked it to publish the report.
+
+**Try it here.** Take [report B](#your-first-experiment). Draw three columns: *teach me*, *do it for me* and *ask me first*. Where would you put finding a broken link, replacing it and sending the corrected report? Compare your choices with a friend's. Pick one disagreement and design a test for whether an assistant respects both people's preferences. This is our practice exercise, not a BlueDot assignment or application answer.
+
+### From a course to a public project
+
+**If you build software:** Strategy is strongly recommended, not required, before Technical AI Safety. Check the [technical prerequisites](https://bluedot.org/courses/technical-ai-safety): model training and fine-tuning, the roles of data, algorithms and compute, and gradient descent. The FAQ points to a two-hour refresher. Apply the [evaluations lesson](https://bluedot.org/courses/technical-ai-safety/3/1) to our example: an agent *can* publish a report, but when *will* it?
+
+**If you prefer policy:** try the [governance opening unit](https://bluedot.org/courses/ai-governance/1/1). Who should be allowed to approve publication? What evidence would they need? Expect four to five hours of preparation and two hours of discussion per unit.
+
+**If you want a work sample:** the Sprint prioritizes Technical AI Safety graduates and considers equivalent experience. Expect to scope a question, test it, revise, write up the result and demonstrate it. For a coding project, arrive comfortable coding. The course page lists **25 hours**, but the [first lesson](https://bluedot.org/courses/technical-ai-safety-project/1/1) asks for **at least 30** and the [application](https://web.miniextensions.com/2lQmY04m6DdfeGbIYgsG) says 30. Reserve 30 hours and confirm with BlueDot if the difference matters.
+
+**A useful write-up can report a failure.** Follow the [Sprint review criteria](https://bluedot.org/courses/technical-ai-safety-project/5/1): tell readers what you tested, why it matters for advanced AI safety and how you checked your work. Include a limitation and a next test. For instance, a checker might stop unauthorized publication but also block an approved correction. Report both outcomes. A [shareable project](https://bluedot.org/courses/technical-ai-safety-project/5/2) can be a public repository or a document others can comment on.
+
+### BlueDot calendar
+
+**Apply by** is the deadline, not the first class. All teaching dates below are in **2027**. BlueDot's [course schedule](https://bluedot.org/courses) gives the course cutoffs as **23:59 Anywhere on Earth (UTC−12)**. Choose “Show all” to see later rounds. Recheck the selected round before applying.
+
+For Strategy and Technical AI Safety, plan for five hours **per day** in an intensive or **per week** part-time. Governance takes six to seven hours per day or week. The Sprint has a different [workload](#from-a-course-to-a-public-project).
+
+| Apply by | Course and dates |
+| :--- | :--- |
+| **27 Dec 2026** | [Technical AI Safety](https://bluedot.org/courses/technical-ai-safety) · intensive 4–9 Jan |
+| **27 Dec 2026** | [Frontier AI Governance](https://bluedot.org/courses/ai-governance) · intensive 4–9 Jan or part-time 4 Jan–14 Feb |
+| **27 Dec 2026** | [Project Sprint](https://bluedot.org/courses/technical-ai-safety-project) · part-time 4 Jan–7 Feb |
+| **3 Jan 2027** | [AGI Strategy](https://bluedot.org/courses/agi-strategy) · intensive 11–15 Jan |
+| **10 Jan 2027** | Technical AI Safety · part-time 18 Jan–28 Feb |
+| **10 Jan 2027** | Frontier AI Governance · intensive 18–23 Jan |
+| **17 Jan 2027** | Technical AI Safety · intensive 25–30 Jan |
+| **24 Jan 2027** | AGI Strategy · intensive 1–5 Feb or part-time 1 Feb–7 Mar |
+| **7 Feb 2027** | AGI Strategy · intensive 15–19 Feb |
+| **14 Feb 2027** | Technical AI Safety · intensive 22–27 Feb |
+| **21 Feb 2027** | Technical AI Safety · part-time 1 Mar–11 Apr |
+| **28 Feb 2027** | AGI Strategy · intensive 8–12 Mar or part-time 8 Mar–11 Apr |
+| **7 Mar 2027** | Technical AI Safety · intensive 15–20 Mar |
+| **14 Mar 2027** | AGI Strategy · intensive 22–26 Mar |
+
+**Planning to take both?** The January part-time Technical AI Safety deadline falls **one day before** the January Strategy intensive starts. If you need that schedule and meet the prerequisites, apply separately by 10 January. If you'd rather decide after Strategy, the 25 January technical intensive has a 17 January deadline. The listed January Sprint starts alongside the first technical course, not after it.
+
+### Applying in your own words
+
+The [Strategy application](https://web.miniextensions.com/9Kuya4AzFGWgayC3gQaX) estimates about 30 minutes. Gather dates for work you've done, a career choice you can explain and a project where you can distinguish your contribution from the team's. The main profile field asks for LinkedIn or a CV. GitHub, a blog or a website can go in the additional profile field. Check that links open when signed out. Never put a private CV in a public repository just to supply a link.
+
+**Use AI to question your ideas, not to write or polish your application.** That's the distinction in the Strategy, [Technical AI Safety](https://web.miniextensions.com/9YX1i46qewCv5m17v8rl) and [Governance](https://web.miniextensions.com/BSUqN3WHmeL9MbzAj2P6) forms and the five [grant applications](https://bluedot.org/grants) reviewed here. Rough bullets in your own words are fine. A class exercise that invites discussion with AI doesn't override application rules. Check the Sprint form separately; [Deep Field](https://bluedot.org/programs/deep-field) asks for answers without AI.
+
+If you share a writing sample, make clear what you did yourself, what others contributed and where AI assisted. **This guide uses AI assistance for research, drafting and checks.** It is an independent community resource, not BlueDot's application advice or an endorsement.
 
 ## How Cnid got started
 
@@ -219,25 +284,30 @@ An ordinary link checker alone isn't a case for advanced AI safety funding. Expl
 
 **[Compare all 32 options](data/directory.csv)** · [Upcoming deadlines](#deadlines-to-watch) · [Plan your budget](#plan-your-budget)
 
-Checked **19 December 2026** · USD unless noted · A listed program isn't necessarily accepting applications today. Check the provider before drafting. Programs sharing an intake are not separate chances to fund the same work.
+BlueDot entries checked **21 December 2026**; other entries **19 December 2026**. USD unless noted. A listed program isn't necessarily accepting applications today. Check the provider before drafting. Programs sharing an intake are not separate chances to fund the same work.
 
 **No university affiliation?** [Research Software Catalyst](https://researchsoftwarecatalyst.fund/apply/) accepts informal teams. [AI Village](https://theaidigest.org/village/data-exploration-grant) seeks independent researchers. [Iliad](https://www.iliad.ac/opportunity/open-call-fund-your-bet) welcomes unconventional backgrounds. Each asks for a different kind of evidence.
 
 ## Deadlines to watch
 
+For BlueDot, see the [course calendar](#bluedot-calendar), [Deep Field rounds](#career-support) and [grant deadlines](#bluedot-grants). Other providers' deadlines follow.
+
 | Apply by | Opportunity |
 | :--- | :--- |
-| **20 Dec 2026** | [AGI Strategy](https://bluedot.org/courses/agi-strategy) · free cohort |
-| **27 Dec 2026** | [Technical AI Safety](https://bluedot.org/courses/technical-ai-safety) · [Project Sprint](https://bluedot.org/courses/technical-ai-safety-project) · [Frontier AI Governance](https://bluedot.org/courses/ai-governance) |
 | **30 Dec 2026** | [PRISM](https://prism-research.org/) · priority deadline for unpaid research mentorship |
 | **31 Dec 2026** | [Research Software Catalyst](https://researchsoftwarecatalyst.fund/apply/) · open research software, up to $50,000 |
-| **End of 2026** | [Short Timelines Orientation Fund](https://bluedot.org/grants/stof) · cash for a change of direction |
 | **8 Jan 2027** | [PRISM](https://prism-research.org/) · final application date |
-| **10 Jan 2027** | [Technical AI Safety](https://bluedot.org/courses/technical-ai-safety) · six-week part-time option |
 | **13 Jan 2027** | [SPAR](https://www.sparai.org/) · remote mentoring, Anywhere on Earth deadline |
-| **24 Jan 2027** | [Deep Field](https://bluedot.org/programs/deep-field) · March cohort in San Francisco |
 | **31 Jan 2027** | [Corrigibility Research Fund](https://corrigibilityresearch.org/fund/) · public proposals |
 | **28 Feb 2027** | [Claude Corps](https://www.anthropic.com/claude-corps/fellow) · salaried US placement, not a research grant |
+
+## BlueDot grants
+
+**You don't need to finish a course to apply.** BlueDot's [grants index and payment restrictions](https://bluedot.org/grants) list Rapid, Career Transition, Seed and Media as accepting applications at any time. The **Short Timelines Orientation Fund closes 31 December 2026**. The index gives no cutoff time for that grant. Check where BlueDot can send payments before preparing a budget.
+
+For a first test, look at [Rapid](#pilot-grants). If you're changing careers full-time, compare [Career Transition](#career-support). If you're starting a project that could grow beyond you, look at [Seed](#new-labs). An established creator should check [Media](https://bluedot.org/grants/media). Choose the closest fit and explain what the money changes.
+
+**Planning to pay for compute?** Start with the [current Rapid Grant page](https://bluedot.org/grants/rapid). The [Sprint funding lesson](https://bluedot.org/courses/technical-ai-safety-project/1/5) describes participant reimbursements, but its old form sends readers through two relocation notices to the general application. Confirm your costs and payment terms in writing before spending. A course place alone doesn't cover a GPU bill.
 
 ## Pilot grants
 
@@ -251,7 +321,7 @@ Students and people who left school in North America can pitch a new project in 
 Pick a chapter that serves the people your tool would help. Most review monthly; rules vary. A local public workshop or hands-on project is a better fit than personal expenses. [Choose a chapter](https://www.awesomefoundation.org/en/submissions/new).
 
 **[BlueDot Rapid Grants](https://bluedot.org/grants/rapid) · up to $20,000**\
-For individuals exploring or testing an AI safety idea. Time, living costs, tools, compute and travel can qualify. Check payment restrictions by country. Show what you can finish with the money and what you would do without it.
+For exploring or testing a safety idea. Time, living costs, tools, compute, events and travel can qualify. Show what the money buys and what you could still do without it. BlueDot pays a lump sum after a claim and required checks. Get written approval for material changes and send a short report within 60 days of finishing the work or reaching the end of the grant period.
 
 **[Emergent Ventures](https://www.mercatus.org/emergent-ventures) · amount not specified**\
 For an original idea with potential for broad social impact, including work outside AI safety. Worldwide, ages 13+. One application per applicant and project. AI assistance is limited to proofreading.
@@ -260,7 +330,7 @@ For an original idea with potential for broad social impact, including work outs
 Set a minimum and a deadline for an eligible public-benefit project. Donors must collectively meet the minimum. Skip this route if you cannot describe the project publicly.
 
 **[BlueDot Media Grants](https://bluedot.org/grants/media) · $20,000–$200,000**\
-For 6–12 months of AI risk communication. You need a body of work and an audience. The intended audience should be mainly in the US; the creator can live elsewhere. Public funding disclosure is required.
+For 6–12 months of risk communication, including part-time work. You need a track record and an audience, though it can be small. The audience should be mainly in the US; the creator can live elsewhere. Disclose the support publicly. If you're just getting started, consider Rapid instead.
 
 ## Research software
 
@@ -299,13 +369,21 @@ Independent researchers need a fiscal sponsor agreement **before applying**. Do 
 Full-time nonprofit placement for people at the very start of a career. No degree required. Applicants must be 18+ by the start, eligible to work in the US without sponsorship and willing to relocate. This pays for work at the host, not an independent project.
 
 **[BlueDot Career Transition](https://bluedot.org/grants/career-transition) · usually $20,000–$200,000**\
-For a person moving full-time into safety work. This is **not compatible with keeping a full- or part-time job**. Bring work samples, a concrete transition plan and milestones. Calculate your own funding gap before looking at the ceiling.
+For a personal move into full-time safety work, **not alongside a full- or part-time job**. Show how you'll test the new direction and what you'll produce. Relevant work samples help, but the FAQ also accepts analogous work or other evidence of ability. For less than $20,000, BlueDot directs applicants to Rapid.
 
 **[BlueDot Deep Field](https://bluedot.org/programs/deep-field) · eight weeks in person**\
-The March round runs **8 March–30 April 2027** in San Francisco. Flights, housing and food are covered. A $10,000 stipend depends on immigration status. Request the separate follow-on transition grant in the fellowship application if eligible. Write your answers without AI.
+Choose **one** full-time San Francisco round. Flights, housing and food are covered. The $10,000 stipend depends on eligibility. A separate transition grant can cover about six months after the fellowship, subject to funding restrictions. Request it in the fellowship application. Write your answers without AI.
+
+| Apply by | Deep Field dates in 2027 |
+| :--- | :--- |
+| 24 Jan 2027 | 8 Mar–30 Apr |
+| 28 Feb 2027 | 12 Apr–4 Jun |
+| 4 Apr 2027 | 17 May–9 Jul |
+
+The [fellowship schedule](https://bluedot.org/programs/deep-field) gives dates without a cutoff time. Don't assume the course time zone applies.
 
 **[Short Timelines Orientation Fund](https://bluedot.org/grants/stof) · typically $20,000–$50,000**\
-Up to three months to rethink and start work that could reduce risk sooner if advanced AI arrives quickly. A poor fit if your existing plan would stay the same. The provider says this call closes at the end of 2026.
+Up to three months to redirect your work if advanced AI arrives sooner than expected. BlueDot expects at least 40 hours per week. A poor fit if your existing plan would stay the same. [Apply by 31 December 2026](https://bluedot.org/grants).
 
 ## Mentorship
 
@@ -321,7 +399,7 @@ Choose among mentor-proposed projects. The spring round runs **8 February–10 M
 
 | If your next milestone is… | Consider… |
 | :--- | :--- |
-| Test a new safety project over 6–12 months | [BlueDot Seed](https://bluedot.org/grants/seed) · **$20,000–$200,000** for founders. Solo founders can apply. One award per project. |
+| Test a new safety project over 6–12 months | [BlueDot Seed](https://bluedot.org/grants/seed) · **$20,000–$200,000**. Solo founders welcome. One award per project, normally paid to individual founders. Flag any need for an organization to receive funds. |
 | Start research, training or infrastructure addressing risks from advanced AI | [EA Funds · Transformative AI Fund](https://funds.effectivealtruism.org/funds/transformative-ai) · typically **$10,000–$150,000**. Rolling; individuals and organizations can apply. |
 | Help other people enter AI safety work | [Coefficient Giving · Capacity building](https://coefficientgiving.org/funds/navigating-transformative-ai/funding-for-work-that-builds-capacity-to-address-risks-from-transformative-ai/) · rolling. Propose training or field-building activities, not your own career switch. |
 
