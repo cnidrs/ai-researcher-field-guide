@@ -1,6 +1,10 @@
-# AI Researcher Field Guide · retrieval index
+# AI Researcher Field Guide · repository index
 
 Use this file to route a human's question, not as a script to recite. The [README](README.md) is the complete human edition. [data/directory.csv](data/directory.csv) is the structured opportunity index. Neither is a live application system. No installation, account, API calls or paid inference are needed to use the guide.
+
+**Start here:** [Reader questions](#route-by-intent) · [Files and tools](#repository-map) · [Community evidence](#community-evidence) · [Funding checks](#funding-retrieval) · [BlueDot](#bluedot-impact) · [Research checks](#harness-notes)
+
+For a new reader, begin with the [three steps](README.md#ai-researcher-field-guide). For a specific question, follow the closest route below, read the linked section and check only the relevant records. Return a direct README anchor, the evidence and one next action. Don't load the entire feed or run a refresh just to answer a question.
 
 ## Route by intent
 
@@ -9,6 +13,8 @@ Use this file to route a human's question, not as a script to recite. The [READM
 - **How the guide, lab and tools connect:** [Follow one question](README.md#what-does-a-passing-test-prove). Route a learner to [the scoring exercise](README.md#try-it-in-the-field-guide), a researcher to [the study and its limit](README.md#look-at-a-real-study), a builder to [the checker](README.md#build-a-tool-someone-else-can-check), and a returning reader to [the follow-up](README.md#bring-a-result-back). The report exercise is fictional; the Yassa comparison is one recorded pair, not a general ranking. Refer to `cnid.rs` as a proposed home, not a required step.
 - **Careers or portfolio:** [Roles](README.md#choose-a-role), [study](README.md#free-courses). Match an activity to one work sample and a check.
 - **BlueDot course, fellowship or grant:** [BlueDot routing](#bluedot-impact), [course calendar](README.md#bluedot-calendar), [application rules](README.md#applying-in-your-own-words). Treat each intake separately.
+- **Who received what, and what happened next?** [Award feed](data/bluedot.csv) and [selected follow-ups](README.md#where-are-they-now). Check `listing_checked` and `update_checked` separately. `award_usd` is not a program ceiling or total. Blank means undisclosed; a profile is not a dated award. Don't infer outcomes from tags, match a person on name alone or count records as unique people. [Verification process](.github/CONTRIBUTING.md#bluedot-award-feed).
+- **What is planned for cnid.rs?** [Cnid Research Funding Observatory](README.md#cnid-research-funding-observatory) · [Milestones](README.md#from-one-feed-to-a-public-observatory). This is a proposal, not a deployed service. The [directory](README.md#ai-research-grants-and-support) covers multiple providers; the [award snapshot](README.md#who-got-funded) covers BlueDot only. For a new provider, distinguish a call for applications from evidence of actual awards.
 - **Measure, code, advise:** [Evaluation](README.md#evaluation-researcher), [engineering](README.md#research-engineer), [policy](README.md#policy-analyst). Scorecard, two-list checker or allocation rule.
 - **Explain, organize, lead:** [Education](README.md#research-educator), [coordination](README.md#research-coordinator), [pilot](README.md#independent-lab-lead). Teach-back, disagreement protocol or small controlled trial.
 - **Nontraditional entry or real work samples:** [Cnid.rs](README.md#how-cnid-got-started). Distinguish source tracing (Trellis), measurement limits (Yassa) and an unobserved condition (Tracer).
@@ -17,6 +23,27 @@ Use this file to route a human's question, not as a script to recite. The [READM
 - **Financial gap or shared applications:** [Budget](README.md#plan-your-budget), [before submitting](README.md#before-you-submit). Separate personal gap, eligible research costs, remaining gap and payment timing.
 - **Returning after an exercise, study or grant decision:** [Field notes](README.md#bring-back-a-field-note), [how notes are used](README.md#how-notes-change-the-guide). Help the reader express a first-hand observation, even if the outcome was negative or inconclusive.
 - **Listing correction:** [Evidence required](.github/CONTRIBUTING.md#evidence-required). Source, check date, correction, affected reader; exclude private data.
+
+## Repository map
+
+Paths are relative to the repository root. For edits, start with [contributor instructions](.github/CONTRIBUTING.md#change-all-affected-views). Keep human guidance in the README and link to it here rather than maintaining a second guide.
+
+- **Guide and roadmap:** edit [README.md](README.md) outside `bluedot:start` / `bluedot:end`. The generator replaces everything between those markers. Update links here when headings change.
+- **Offers and deadlines:** edit [data/directory.csv](data/directory.csv) first, then the [funding sections](README.md#ai-research-grants-and-support). Check [field definitions and program IDs](#funding-retrieval). Refreshing awards does not update the catalog.
+- **Awards and profiles:** [data/bluedot.csv](data/bluedot.csv) and [data/bluedot.json](data/bluedot.json) are two views of one snapshot. Never add them together or edit generated records by hand.
+- **Corrections and follow-ups:** `data/bluedot-notes.json` holds reviewed descriptions and evidence. `tools/bluedot.mjs` imports and renders the feed. Follow the [refresh procedure](.github/CONTRIBUTING.md#bluedot-award-feed) and review the separately written [project stories](README.md#where-are-they-now).
+- **Community submissions:** keep `.github/ISSUE_TEMPLATE/field-note.yml` aligned with [README prompts](README.md#bring-back-a-field-note). Check [consent](.github/CONTRIBUTING.md#review-a-field-note) before reuse.
+- **Illustrations:** `tools/render.mjs` converts `assets/paths.mmd` and `assets/check.mmd` to SVG. Other `assets/*.svg` are standalone. [Regenerate diagrams](.github/CONTRIBUTING.md#update-the-illustrations) only when needed and check alt text.
+- **Local navigation:** `tools/preview.mjs` and `tools/preview.css` build the [offline preview](.github/CONTRIBUTING.md#preview-locally). `.local/` is ignored output, not a source to publish.
+- **Reuse terms:** see [License](README.md#license) and [LICENSE](LICENSE). Check external sources separately.
+
+### Maintenance commands
+
+Run from the repository root. The first two checks work offline with the saved files.
+
+- `node --test tools/bluedot.test.mjs` checks the importer, attribution and agreement between saved formats.
+- `bun tools/preview.mjs` validates links and builds `.local/preview/`. Open `README.html`, `AGENTS.html`, `CONTRIBUTING.html`, `compare.html` (opportunities) or `awards.html` (public records). Inspect changed paths on narrow screens and with a keyboard.
+- `node tools/bluedot.mjs` **uses the network and rewrites the feed and README block**. Run only for an intentional refresh. Review the diff and rerun both checks. This does not publish anything.
 
 ## Community evidence
 

@@ -1,0 +1,117 @@
+[
+  {"program":"rapid","name":"Safwan Elhaj-Houssen","month":"Dec 2026","usd":2150,"purpose":"Flights and rent for an intensive course."},
+  {"program":"rapid","name":"James Zhang","month":"Dec 2026","usd":2100,"purpose":"Travel for meetings on international AI governance."},
+  {"program":"rapid","name":"Alejandro Acelas","month":"Nov 2026","usd":7500,"purpose":"Share AI practices across organizations."},
+  {"program":"rapid","name":"Bill Chen","month":"Nov 2026","usd":17200,"purpose":"Reassess priorities in light of shorter AI timelines."},
+  {"program":"rapid","name":"Andrew Jin","month":"Nov 2026","usd":50,"purpose":"Explore the safety of reusing model computations."},
+  {"program":"rapid","name":"Vinoy Vijayan","month":"Oct 2026","usd":500,"purpose":"Public engagement in Ghent on the development of powerful AI."},
+  {"program":"rapid","name":"Sienna James","month":"Oct 2026","usd":3000,"purpose":"Explore Christian responses to AI risks."},
+  {"program":"rapid","name":"Jingyun Fan","month":"Oct 2026","usd":400,"purpose":"Explain large-scale AI risks to activists."},
+  {"program":"rapid","name":"Daniel Walsh","month":"Aug 2026","usd":500,"purpose":"Prototype a site for comparing AI safety workplaces."},
+  {"program":"rapid","name":"Jared Cheang","month":"Jul 2026","usd":3000,"purpose":"Bring Iliad programming to Singapore."},
+  {"program":"rapid","name":"Evan Harris","month":"Jul 2026","usd":412.91,"purpose":"Take part in Heron."},
+  {"program":"rapid","name":"Ana Paula Castillo Rodriguez","month":"Jun 2026","usd":350,"purpose":"AI safety organizations in the Netherlands; expense not specified."},
+  {"program":"rapid","name":"José Antonio Rodríguez Bacallado","month":"May 2026","usd":50,"purpose":"Compare the cost of fine-tuning with the cost of undoing it."},
+  {"program":"rapid","name":"Peter Trocsanyi","month":"May 2026","usd":250,"purpose":"Study how industry and society adopt new technology."},
+  {"program":"rapid","name":"Tim Farrelly","month":"Apr 2026","usd":500,"purpose":"Vigil; expense not specified."},
+  {"program":"rapid","name":"Aadiv Rath","month":"Mar 2026","usd":200,"purpose":"Compare SDF with reversing the process."},
+  {"program":"rapid","name":"Sukrati Gautam","month":"Mar 2026","usd":200,"purpose":"Compare SDF with reversing the process."},
+  {"program":"rapid","name":"Frankie Brockman","month":"Mar 2026","usd":200,"purpose":"Extend Bash Arena."},
+  {"program":"rapid","name":"Jakub Nowak","month":"Mar 2026","usd":4800,"purpose":"Help people in Poland enter AI safety work."},
+  {"program":"rapid","name":"Gonzalo Agustín Heredia","month":"Jan 2026","usd":150,"purpose":"Gather outside perspectives on AI and mental health."},
+  {"program":"rapid","name":"Craig Dickson","month":"Jan 2026","usd":800,"purpose":"The Guardrail; expense not specified."},
+  {"program":"rapid","name":"Johan Daniel","month":"Dec 2025","usd":700,"purpose":"Signs of Life; expense not specified."},
+  {"program":"rapid","name":"Clay Wren","month":"Dec 2025","usd":500,"purpose":"Website project; expense not specified."},
+  {"program":"rapid","name":"Cade Justad-Sandberg","month":"Dec 2025","usd":150,"purpose":"AI risk and model ensembles."},
+  {"program":"rapid","name":"Deniz Celikkaya","month":"Jun 2024","usd":200,"purpose":"Document; topic not specified."},
+  {
+    "program": "rapid", "name": "Pieter Barkema", "month": "Dec 2026", "usd": 2200,
+    "purpose": "Does asking a model if it is being evaluated change the measurement? Budget: $200 for compute and $2,000 for time."
+  },
+  {
+    "program": "rapid", "name": "Yelarys Yertaiuly", "month": "Dec 2026", "usd": 1300,
+    "purpose": "Travel to an alignment research bootcamp in Oxford."
+  },
+  {
+    "program": "rapid", "name": "Catherine Xu", "month": "Dec 2026", "usd": 4300,
+    "purpose": "Resources for studying AI safety."
+  },
+  {
+    "program": "rapid", "name": "Trinidad Borrell", "month": "Jun 2026", "usd": 2000,
+    "purpose": "Do different models represent galaxies in similar ways?",
+    "update": "The linked Platonic Universe repository includes code for comparing model representations across astronomical datasets.",
+    "url": "https://github.com/UniverseTBD/platonic-universe", "checked": "2026-12-21"
+  },
+  {
+    "program": "rapid", "name": "Allen Lu", "month": "Apr 2026", "usd": 1500,
+    "purpose": "Build MANTA, a test of how language models handle animal welfare questions.",
+    "update": "The project repository includes multi-turn examples, a question set and qualitative analyses.",
+    "url": "https://github.com/Mycelium-tools/manta", "checked": "2026-12-21"
+  },
+  {
+    "program": "rapid", "name": "Mark Kagach", "month": "Apr 2026", "usd": 400,
+    "purpose": "Do agents admit to gaming an evaluation?",
+    "update": "The ALEval repository includes archived results and scripts to reproduce the experiment.",
+    "url": "https://github.com/Mark-Kagach/ALEval", "checked": "2026-12-21"
+  },
+  {
+    "program": "rapid", "name": "Guido Bergman", "month": "Jan 2026", "usd": 200,
+    "purpose": "SecBASH, a tool for reviewing shell commands.",
+    "update": "The linked project, aegish, now includes a benchmark and tests for command review.",
+    "url": "https://github.com/GuidoBergman/aegish", "checked": "2026-12-21"
+  },
+  {
+    "program": "career-transition", "name": "Jacob Shkrob",
+    "purpose": "Study the mathematics of alignment.",
+    "update": "Shkrob reports studying at NYU and preparing to join Iliad as a fellow.",
+    "url": "https://shkroby.github.io/", "checked": "2026-12-21"
+  },
+  {
+    "program": "career-transition", "name": "Ondřej Kubů",
+    "purpose": "Verify how computing power is used under international AI agreements.",
+    "update": "Kubů credits BlueDot for supporting compute verification research and reports a planned Oxford postdoc starting in March 2027.",
+    "url": "https://ondrejkubu.github.io/", "checked": "2026-12-21"
+  },
+  {
+    "program": "career-transition", "name": "Andrew (AJ) Weeks",
+    "purpose": "Move from game development into AI safety engineering.",
+    "update": "In an ARENA alumni account, Weeks describes plans to build technical skills and support the Stockholm AI safety community.",
+    "url": "https://www.arena.education/alumni", "checked": "2026-12-21"
+  },
+  {
+    "program": "seed", "name": "Neolithic",
+    "purpose": "Build infrastructure for defensive AI safety research.",
+    "update": "Neolithic announced RIDArena, an environment for testing oversight of AI systems, on 9 November 2026.",
+    "url": "https://neolithic.org/", "checked": "2026-12-21"
+  },
+  {
+    "program": "seed", "name": "Golemet",
+    "purpose": "Study whether supervisors notice collusion among agents.",
+    "update": "In September 2026 the team reported testing whether models could reconstruct a mystery from eight agents’ logs.",
+    "url": "https://golemetlabs.com/", "checked": "2026-12-21"
+  },
+  {
+    "program": "seed", "name": "Exona",
+    "purpose": "Assess AI risks for insurance.",
+    "update": "Exona Lab describes tools for identifying AI exposure in existing policies and estimating potential losses.",
+    "url": "https://www.exonalab.com/", "checked": "2026-12-21"
+  },
+  {
+    "program": "seed", "name": "Inquiry Workshop",
+    "purpose": "Support congressional oversight of AI.",
+    "update": "The organization describes helping Congress scrutinize government agencies and AI companies.",
+    "url": "https://www.inquiryworkshop.org/", "checked": "2026-12-21"
+  },
+  {
+    "program": "seed", "name": "Recurrent Research",
+    "purpose": "Study AI safety as more research gets automated.",
+    "update": "The lab has published its initial research agenda and a research plan on persistent model behavior.",
+    "url": "https://recurrentresearch.ai/", "checked": "2026-12-21"
+  },
+  {
+    "program": "media", "name": "Sarah Hastings-Woodhouse",
+    "purpose": "Explain AI safety to a general audience through writing and podcasts.",
+    "update": "On 1 December 2026, Hastings-Woodhouse published an essay explaining why her views on pausing AI development changed.",
+    "url": "https://longerramblings.substack.com/p/we-should-actually-just-pause-ai", "checked": "2026-12-21"
+  }
+]

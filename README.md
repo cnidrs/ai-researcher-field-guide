@@ -2,6 +2,8 @@
 
 **Hey! Got an AI safety or alignment idea? Let’s find funding for it.**
 
+**$400 to test whether AI agents admit to gaming a task. $2,200 for compute and research time.** Those are real [BlueDot Rapid awards](https://bluedot.org/grants/rapid). Starting a lab? [Seed Grants](https://bluedot.org/grants/seed) offer **$20,000–$200,000**. [Compare all five grants](#bluedot-grants) or [see what recipients built](#where-are-they-now).
+
 Follow these three steps to turn your idea into a project you can pitch:
 
 1. **[Pick one question to test](#from-a-paper-exercise-to-ai-safety).** What could go wrong, who would it affect, and how would you know if your idea helped?
@@ -69,7 +71,7 @@ Try the [research engineer exercise](#research-engineer). Give your checker two 
 
 What if a checker accepts a list with the same link repeated twice? [Leave a field note](#share-what-you-learned) with the input, the result you expected and what actually happened. Another reader can try it, a builder can turn it into a test, and a researcher can investigate when that mistake matters.
 
-**The idea for `cnid.rs`:** give each research question a home where you can try an exercise, inspect the evidence, find the tool and see what other people discovered. For now, you can follow that path here on GitHub.
+**The idea for `cnid.rs`:** give each research question a home where you can try an exercise, inspect the evidence, find the tool and see what other people discovered. The [proposed Funding Observatory](#cnid-research-funding-observatory) would add a way to see who funded related work. For now, you can follow that path here on GitHub.
 
 ## Choose a role
 
@@ -303,6 +305,50 @@ For BlueDot, see the [course calendar](#bluedot-calendar), [Deep Field rounds](#
 
 ## BlueDot grants
 
+<!-- bluedot:start -->
+**[BlueDot Impact](https://bluedot.org/grants) · 21 December 2026 · USD.** Compare the amount for one grant with the total BlueDot reports for the whole program, including awards without public profiles.
+
+| Per grant | Purpose and total awarded |
+| :--- | :--- |
+| **Up to $20,000** | [Rapid](https://bluedot.org/grants/rapid) · Time, travel, compute or a pilot. **$4.7M** across 1,477 grants. |
+| **Usually $20,000 to $200,000** | [Career Transition](https://bluedot.org/grants/career-transition) · Switch to safety work full-time. **$6.1M** across 93 grants. |
+| **$20,000 to $200,000** | [Seed](https://bluedot.org/grants/seed) · Start a project or lab. **$1.7M** across 20 grants. |
+| **$20,000 to $200,000** | [Media](https://bluedot.org/grants/media) · Reach an existing audience. **$1M** across 12 grants. |
+| **Typically $20,000 to $50,000** | [Short Timelines Orientation](https://bluedot.org/grants/stof) · Change direction on a short timeline. **$229k** across 7 grants. |
+
+### Who got funded?
+
+**[Search the public grant feed](data/bluedot.csv)** · [JSON Feed](data/bluedot.json) · 1,023 [Rapid awards](https://bluedot.org/grants/rapid) and 69 selected profiles across Seed, Media and Career Transition. 13 entries have a sourced update.
+
+| Recent Rapid awards | Recipient or team · purpose or topics |
+| :--- | :--- |
+| **$2,150** · Dec 2026 | Safwan Elhaj-Houssen · Flights and rent for an intensive course. |
+| **$2,100** · Dec 2026 | James Zhang · Travel for meetings on international AI governance. |
+| **$1,300** · Dec 2026 | Yelarys Yertaiuly · Travel to an alignment research bootcamp in Oxford. |
+| **$2,200** · Dec 2026 | Pieter Barkema · Does asking a model if it is being evaluated change the measurement? Budget: $200 for compute and $2,000 for time. |
+| **$4,300** · Dec 2026 | Catherine Xu · Resources for studying AI safety. |
+
+This is a dated snapshot, not a complete list of recipients. A person can have several awards. BlueDot lists no individual Orientation profiles here. Blank amounts or dates mean undisclosed, not zero. 4 Rapid records exceed the advertised $20,000 ceiling. Use the current terms when budgeting.
+<!-- bluedot:end -->
+
+Search the CSV for a name or topic like `Travel` or `Evaluations`. **Keyword tags** are automatic clues, not BlueDot categories. **Reviewed** rows have a short description. For the original wording, open the public listing and expand “Show more”. For follow-ups, filter `update_source` for nonblank cells. A blank update means we haven’t verified one.
+
+### Where are they now?
+
+Here’s what you can check for yourself. These are public records of work or plans, not claims that a grant caused a particular result. Individual amounts are shown only when BlueDot lists them.
+
+| Funded work | What you can see now |
+| :--- | :--- |
+| **$400 · Mark Kagach**, Rapid, April 2026. Do agents tell the truth about how they earned a reward? | [ALEval](https://github.com/Mark-Kagach/ALEval) includes the results and scripts to rerun the experiment. |
+| **$1,500 · Allen Lu**, Rapid, April 2026. How do models handle animal welfare questions over several turns? | [MANTA](https://github.com/Mycelium-tools/manta) includes sample conversations and a question set you can inspect. |
+| **Career Transition · Ondřej Kubů**. Can countries verify how computing power is used? | [Kubů’s research page](https://ondrejkubu.github.io/) links to a literature review and describes plans to join Oxford in March 2027. |
+| **Seed · Neolithic**. Build tools to test AI oversight. | The team [announced RIDArena](https://neolithic.org/) in November 2026. Researchers can vary the tasks, permissions and monitoring setup. |
+| **Media · Sarah Hastings-Woodhouse**. Explain AI risk to a wider audience. | In a [December 2026 essay](https://longerramblings.substack.com/p/we-should-actually-just-pause-ai), she traces how her view on pausing AI development changed. |
+
+Follow-ups checked 21 December 2026. [How to refresh or correct the feed](.github/CONTRIBUTING.md#bluedot-award-feed) · [The plan to cover more funders](#cnid-research-funding-observatory).
+
+### Before you budget
+
 **You don't need to finish a course to apply.** BlueDot's [grants index and payment restrictions](https://bluedot.org/grants) list Rapid, Career Transition, Seed and Media as accepting applications at any time. The **Short Timelines Orientation Fund closes 31 December 2026**. The index gives no cutoff time for that grant. Check where BlueDot can send payments before preparing a budget.
 
 For a first test, look at [Rapid](#pilot-grants). If you're changing careers full-time, compare [Career Transition](#career-support). If you're starting a project that could grow beyond you, look at [Seed](#new-labs). An established creator should check [Media](https://bluedot.org/grants/media). Choose the closest fit and explain what the money changes.
@@ -443,6 +489,22 @@ Keep three totals: what you need, what's eligible and what's still uncovered. Ch
 4. **Protect the collaboration.** List people, hours, equipment, other applications and award periods. Ask about overlaps in writing. Don't budget the same hours twice or count credits as income.
 5. **Keep a record.** Save the receipt, decision date and reporting requirements privately.
 
+## Cnid Research Funding Observatory
+
+**Proposed for `cnid.rs` · not live.** Imagine you have $500 for an evaluation. Who has funded similar work? What did the money cover? Can you run someone’s experiment before paying to start your own?
+
+Today you can [browse BlueDot’s public awards](#who-got-funded), [inspect selected projects](#where-are-they-now) and [look for a grant](#ai-research-grants-and-support). The directory lists opportunities from many providers. The award feed covers BlueDot alone and updates after manual review.
+
+### From one feed to a public observatory
+
+1. **Make the BlueDot feed repeatable.** Have a second maintainer [refresh the snapshot](.github/CONTRIBUTING.md#bluedot-award-feed) and trace a sample back to the source. Test a withdrawn name, a repeat recipient and a missing amount. A failed import must leave the last reviewed snapshot available.
+2. **Add one more funder.** Find an official public award list with clear reuse terms. Record its coverage and omissions. Match each award to its funder, program, source, original currency, amount and date when disclosed. Keep profiles without award details separate. Check for duplicate projects and shared funding before combining totals.
+3. **Connect awards to evidence.** Link a paper, repository, public report or recipient update to the specific project. Date each check and label plans separately from published work. Let readers request corrections or removal. No public update means *unknown*, not *unsuccessful*.
+4. **Build a read-only preview.** Let readers filter by funder, topic, amount, date and available results. Keep CSV and JSON Feed downloads. Test whether a new reader on a phone or using a keyboard can find an evaluation under $500, check the original award and open the work.
+5. **Launch on `cnid.rs` after review.** Publish coverage, last-checked dates and a correction contact alongside the data. Assign a maintainer, schedule refresh checks and review changes before publishing. Rehearse restoring the last approved version without restoring withdrawn names.
+
+**Want to help choose the second funder?** [Suggest a public award list](.github/CONTRIBUTING.md#correct-a-listing-or-suggest-one) with an official source and an example of what readers could learn. Please don’t send private applications or correspondence.
+
 ## Share what you learned
 
 **A field note is a short account of something you tried yourself.** You can write one after your first exercise, a course, an experiment or a grant decision. You don't need a publication, funding or a successful result.
@@ -475,7 +537,7 @@ If you try a note, reply with **what you kept, what you changed and what happene
 
 The guide welcomes research in science, accessibility, education and the public interest alongside AI safety. No paid placements, referral links or rankings by award size. Inspired by [Hiring Without Whiteboards](https://github.com/poteto/hiring-without-whiteboards). Designed with [GitHub README Designer](https://github.com/cnidrs/github-readme-designer).
 
-[Back to the first experiment](#your-first-experiment) · [Funding directory](#ai-research-grants-and-support) · [Index for AI assistants](AGENTS.md)
+[Back to the first experiment](#your-first-experiment) · [Funding directory](#ai-research-grants-and-support) · [Observatory roadmap](#cnid-research-funding-observatory) · [Index for AI assistants](AGENTS.md)
 
 ## License
 
