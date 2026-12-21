@@ -39,6 +39,16 @@ Help a reader make a decision, even if the decision is to skip a program. No spo
 3. Keep the `support_usd` field for monetary amounts only, without thousands separators. Spell out durations elsewhere. Use `cash` for grant programs, not salaries, mentoring, credits or uncertain in-kind support.
 4. Open the changed links signed out. Test both themes, narrow screens and keyboard navigation. Verify that text alone answers the reader's question.
 
+## BlueDot award feed
+
+The [grant table and recent awards](../README.md#bluedot-grants), [CSV](../data/bluedot.csv) and [JSON Feed](../data/bluedot.json) are a reviewed snapshot, separate from the application catalog. They cover the public listings, not every grantee. Never reconstruct missing amounts, dates or names.
+
+1. From the repository root run `node tools/bluedot.mjs` (Node 24, network required). It reads the [index](https://bluedot.org/grants), five public program pages and the same public list as Rapid’s **Show more**. No accounts, applications, biographies or external profile crawling. Review the diff before publication. Check for new programs, omitted or withdrawn listings, stale totals and unexpected names. Source or note mismatches stop the refresh; investigate rather than overriding them.
+2. For a follow-up, match the program, displayed name, project and, where disclosed, award month and USD amount. Check an author, project or institution page signed out. In `data/bluedot-notes.json` add a short `purpose` and, for a professional update, `update`, `url` and ISO `checked` date. Distinguish a plan from an outcome. Never infer identities from names alone, collect contact details or infer that funding caused the result. The generator does not re-verify these sources. Review them and the handpicked README stories separately.
+3. Regenerate and run `node --test tools/bluedot.test.mjs` and the offline preview below. Confirm new names and topic labels in context. Dates on the listing are independent of the follow-up checks. Subscriber IDs derive from public identifiers (including Rapid project titles); a corrected title may appear as a new item. The files change only on manual refresh and publication.
+
+To correct a public fact, use the listing correction link above with the program, public source and correction. Do not post sensitive evidence. If BlueDot withdraws a name, remove the related note and any README mention before refreshing. Don’t restore it from a previous snapshot.
+
 ## Suggest an exercise
 
 If suggesting an exercise, include sample inputs, a way to check the result and a low-cost alternative. Mark fictional data as such. Link course recommendations to their providers and note any prerequisites.

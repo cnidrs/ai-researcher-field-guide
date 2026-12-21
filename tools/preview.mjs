@@ -47,6 +47,8 @@ for (const [file, markdown] of docs) {
     .replace(/href="(?:\.\.\/|\.github\/)?(README|AGENTS|CONTRIBUTING)\.md(?=["#])/g, 'href="$1.html')
     .replaceAll('href="LICENSE"', 'href="../../LICENSE"')
     .replace(/href="(?:\.\.\/)?data\/directory.csv"/g, 'href="compare.html"')
+    .replace(/href="(?:\.\.\/)?data\/bluedot\.csv"/g, 'href="awards.html"')
+    .replace(/href="(?:\.\.\/)?data\/bluedot\.json"/g, 'href="../../data/bluedot.json"')
     .replaceAll('href="../assets/', 'href="../../assets/');
   pages.set(name, page(markdown.split("\n")[0].slice(2), body));
 }
@@ -71,6 +73,30 @@ pages.set("compare.html", page("Compare opportunities", `<style>${filters}</styl
 <p>Choose one type of support. Amounts are in USD. Check dates with the provider.</p>
 <fieldset><legend>Type of support</legend>${choices}</fieldset>
 <p><a href="../../data/directory.csv">Download all ${data.length} as CSV</a></p>${entries.join("")}`));
+
+const feed = JSON.parse(await load("data/bluedot.json"));
+const awardFilters = ["All", "With updates", "Rapid", "Career Transition", "Seed", "Media"];
+const awardTabs = awardFilters.map((name, i) =>
+  `<label><input type="radio" name="award" value="${i}" ${i ? "" : "checked"}>${name}</label>`).join("");
+const awardStyles = awardFilters.slice(1).map((_, i) =>
+  `main:has(input[value="${i+1}"]:checked) article:not(.show-${i+1}){display:none}`).join("\n");
+const awards = feed.items.map(item => {
+  const kind = awardFilters.findIndex(name => item.title.endsWith(` · ${name}`));
+  assert(kind >= 2 && new URL(item.url).origin === "https://bluedot.org");
+  const [description, update] = item.content_text.split("\n\n");
+  if (update) assert.equal(new URL(item.external_url).protocol, "https:");
+  return `<article class="show-${kind}${update ? " show-1" : ""}">
+<h3>${html(item.title)}</h3><p>${html(description)}</p>
+${update ? `<p>${html(update.split("\n")[0])} <a href="${html(item.external_url)}">Read the source</a></p>` : ""}
+<a href="${html(item.url)}">BlueDot listing</a></article>`;
+});
+pages.set("awards.html", page(feed.title, `<style>${awardStyles}
+article{border-bottom:1px solid var(--rule);padding-bottom:1em}article h3{margin-top:1em}</style>
+<a href="README.html#bluedot-grants">Back to BlueDot grants</a><h1>Who got funded?</h1>
+<p>${html(feed.description)}</p><p>Choose a group, then use your browser’s Find command to search names or topics.</p>
+<fieldset><legend>Browse ${awards.length.toLocaleString("en-US")} records</legend>${awardTabs}</fieldset>
+<p><a href="../../data/bluedot.csv">Download CSV</a> · <a href="../../data/bluedot.json">JSON Feed</a></p>
+${awards.join("")}`));
 
 for (const [name, body] of pages) {
   for (const [, target, anchor] of body.matchAll(/href="(?!https?:)([^"#]*)(?:#([^"]+))?"/g)) {
