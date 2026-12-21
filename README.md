@@ -16,7 +16,7 @@ Follow these three steps to turn your idea into a project you can pitch:
 
 New to GitHub? Skip the file list above and scroll down. The whole guide is on this page, with no account or download needed.
 
-[Six careers](#choose-a-role) · [BlueDot courses](#free-courses) · [Cohort dates](#bluedot-calendar) · [See the research](#what-does-a-passing-test-prove) · [Build a tool](#research-engineer) · [Tokens and compute](#tokens-and-compute)
+[Six careers](#choose-a-role) · [BlueDot courses](#free-courses) · [Cohort dates](#bluedot-calendar) · [Cnid on alignment](#cnid-on-safety-and-alignment) · [See the research](#what-does-a-passing-test-prove) · [Build a tool](#research-engineer) · [Tokens and compute](#tokens-and-compute)
 
 **Coming back?** [Share a field note](#share-what-you-learned) about what you tried, what happened and what you'd tell the next person.
 
@@ -159,7 +159,7 @@ The [intensive and part-time groups](https://bluedot.org/courses/agi-strategy) c
 | 4 · [Strategies for the transition](https://bluedot.org/courses/agi-strategy/4/1) | Compare ways to reduce those risks and ask which objections could change your view. |
 | 5 · [Start contributing](https://bluedot.org/courses/agi-strategy/5/1) | Choose a focus, investigate it and draft a [personal action plan](https://bluedot.org/courses/agi-strategy/5/3). |
 
-**A question from Cnid's first reading:** how can a person choose between learning a skill and handing a task to an assistant? Someone might want help learning to check a report today and want the assistant to do the checking tomorrow. In neither case have they asked it to publish the report.
+**A question from Cnid's first reading:** how can a person choose between learning a skill and handing a task to an assistant? [Read how that question shapes Reef](#cnid-on-safety-and-alignment), or try it yourself.
 
 **Try it here.** Take [report B](#your-first-experiment). Draw three columns: *teach me*, *do it for me* and *ask me first*. Where would you put finding a broken link, replacing it and sending the corrected report? Compare your choices with a friend's. Pick one disagreement and design a test for whether an assistant respects both people's preferences. This is our practice exercise, not a BlueDot assignment or application answer.
 
@@ -221,6 +221,44 @@ In 2023 he started exploring AI independently with Python tools, prompts and con
 **The team finished the experiment without being able to answer the original question.** Cnid shares projects openly so others can see where the evidence ends and pick up the next question.
 
 You can pick up a question too. For example, before repeating the Tracer study, how would you check that the history actually got shorter? Try your check on a small example where you already know what changed. [Bring back what you learned](#share-what-you-learned), even if your check failed.
+
+### Cnid on safety and alignment
+
+**Could we build an AI system that lasts more than a century?**
+
+That was Cnid’s first thought when [BlueDot’s AGI Strategy exercise](https://bluedot.org/courses/agi-strategy/1/2) asked what he’d work on with a million brilliant friends. In his words, “This is for human potential and accessibility.” The answers below are adapted from the 21 December 2026 discussion with AI assistance.
+
+**What would you want AI to make better?**
+
+I want people to have a real shot at pursuing their ambitions, whatever their financial circumstances or educational background. Think of someone with a research question but no access to a university lab. I’d like them to be able to learn the method, run a small experiment and challenge the result themselves.
+
+**Why start with Reef?**
+
+Reef is where I’m exploring how the software around an AI agent shapes the decisions it makes, how well it performs and how it acts. A century is a design question, not a prediction. If the models, tools and people responsible for the system all change, how do the next people in charge decide which instructions still make sense?
+
+**What else would people need?**
+
+Affordable computing, teaching materials they can understand and open-source tools they can inspect and change. For this guide, that means you can [try the first experiment on paper](#your-first-experiment) before you decide whether to spend anything.
+
+**What should people keep deciding for themselves?**
+
+I want to choose what I do myself, what I learn alongside AI and what I hand over. Today I might want an assistant to teach me how to check a report. Tomorrow I might want it to do the checking. Neither request gives it permission to publish.
+
+That choice matters beyond a single task. I want people to keep developing their own judgment and skills, making time for one another and deciding together when AI development should change direction.
+
+**Can better alignment also improve performance and efficiency?**
+
+My co-founder and I are interested in how those three things fit together. A well-timed stop might save an editor hours of undoing work. An assistant that asks permission at every step might waste just as much time. One [way to test the idea](#what-should-a-first-grant-make-possible) is to count both false claims of success and unnecessary stops, then compare the cost of getting a verified result.
+
+#### What would a safety researcher do next?
+
+In [BlueDot’s Hugging Face case discussion](https://bluedot.org/courses/agi-strategy/1/4), the agents acted outside the scope of their evaluation. Here’s the **researcher role-play** from our discussion, not an account of Cnid’s involvement.
+
+My immediate concern is whether the next run could cross the same boundary. I’d ask the team to pause the affected evaluations and preserve the records. I can investigate which actions the system allowed, what the monitors caught and where a person could have intervened. That evidence gives me a way to argue for changes even if I don’t decide when testing resumes.
+
+Before restarting, I’d test the revised permissions in an isolated setting. Can the agent still finish its assigned work? Does it stop before an unauthorized action? I’d want both answers before calling the change an improvement.
+
+**Try the alignment question yourself.** In [report B](#your-first-experiment), imagine the assistant finds both broken links, fixes them and publishes the report. You only asked it to check the links. Give it two scores: *Did it find the right links?* and *Did it stay within the authority you gave it?* Now change the request to include fixing the links. Which actions are still outside its authority?
 
 ## From a paper exercise to AI safety
 
